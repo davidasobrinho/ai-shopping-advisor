@@ -1,0 +1,38 @@
+{
+  "_about": "Answers from SOBRI's onboarding interview. Empty answers mean the advisor must say it does not know. Sources: SOBRI's own articles and its founder.",
+  "the-tasting": {
+    "Which products should never be shown on a person or in a room, and why?": "",
+    "Which details of each product must survive an image exactly?": "See product knowledge: critical details per product.",
+    "Do you have your own model or interior photos we may use?": "Yes: the brand's lookbook photos and the SOBRI Cork House."
+  },
+  "sizing": {
+    "How does each garment fit?": "",
+    "What are the key measurements per size?": "",
+    "Which products get returned for size most often?": ""
+  },
+  "gifting": {
+    "What are your best gifts, and for whom?": "",
+    "Do you offer gift wrap, a gift note or gift receipts?": "",
+    "What is your exchange policy for gifts?": ""
+  },
+  "occasions": {
+    "What are your delivery times by region?": "",
+    "Do you have stories about the makers or places?": "Yes: the makers in Benedita, Barcelos, Romariz, Milheiros de Poiares and S. Paio de Oleiros, and Chapelaria Centro da Moda in Porto, open since 1897."
+  },
+  "materials-and-care": {
+    "What is each product made of?": "Cork leather pieces: thin natural cork from SEDACOR bonded to an organic cotton base. Expanded cork pieces: virgin cork granules bound by the cork's own resin under steam, no additives. B.CORK: cotton coated with natural cork powder, developed with TINTEX.",
+    "How should each product be cared for?": "",
+    "How does the material age with use?": "",
+    "Which claims about the material are you comfortable making in public?": "Cork is stripped every nine years without cutting the tree. Expanded cork uses no additives and its process runs mostly on its own biomass waste."
+  },
+  "courtesy": {
+    "In which moments would you like the advisor to offer a courtesy?": "Prototype default: a meaningful occasion, or a second try after a piece did not work out. Never after a problem: the team decides any goodwill gesture.",
+    "What may it offer?": "Prototype default: up to 10% off, once per visit.",
+    "When must it never offer one?": "When the shopper asks for a discount or hesitates on price."
+  },
+  "recovery": {
+    "What is your returns and exchange policy?": "",
+    "What may the advisor offer when something went wrong?": "",
+    "When must a person take over?": "Damaged items, order problems, complaints, and anything the advisor cannot answer well."
+  }
+}

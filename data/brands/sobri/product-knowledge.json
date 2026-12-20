@@ -1,0 +1,283 @@
+{
+  "cork-pocket-tee-black": {
+    "critical_details": [
+      "the pocket strip is BLACK cork leather, the same black as the shirt, never tan or brown",
+      "a single chest pocket on the wearer's left",
+      "crew neck",
+      "plain black cotton, no print"
+    ],
+    "likely_doubts": [
+      "size and fit",
+      "how the cork pocket feels and washes"
+    ],
+    "tip": "The cork strip sits flush on the pocket, so it reads as a quiet texture rather than a logo.",
+    "pairs_with": [
+      "cork-baseball-cap",
+      "cork-card-holder"
+    ],
+    "facts": [
+      "Fit: true to size with a relaxed cut. An M wears like an M. Choose one size up only for an oversized, even more relaxed look.",
+      "100% organic cotton and light, so it is good for summer. For colder days, the Cork Pocket Knit.",
+      "Made in Barcelos, Portugal. Organic cotton, 140 g/m². A classic crew neck.",
+      "The design is genderless, with the same fit for everyone. It has the same fabric, fit and size chart as the SOBRI Tee, White.",
+      "Not see-through."
+    ]
+  },
+  "sobri-tee-white": {
+    "critical_details": [
+      "white cotton tee",
+      "a single short line of small black text across the chest that reads '4.18 SOBRI 295'",
+      "no other print"
+    ],
+    "likely_doubts": [
+      "size and fit",
+      "how visible the print is"
+    ],
+    "tip": "The print is one quiet line across the chest, more like a note than a graphic.",
+    "pairs_with": [
+      "bcork-flat-cap"
+    ],
+    "facts": [
+      "Fit: true to size with a relaxed cut. An M wears like an M. Choose one size up only for an oversized, even more relaxed look.",
+      "Made in Barcelos, Portugal. 100% organic cotton, 140 g/m², and light, so it is good for summer.",
+      "The design is genderless, with the same fit for everyone. It has the same fabric, fit and size chart as the Cork Pocket Tee, Black.",
+      "Not see-through: confirmed by SOBRI, including when worn on a sunny day."
+    ]
+  },
+  "2020-message-tee": {
+    "critical_details": [
+      "white cotton tee",
+      "small black print on the chest: the word 'SOBRI', then three short lines in Portuguese",
+      "the print reads 'SOBRI. Esta é uma t-shirt sem género, desenhada no Porto e produzida em Barcelos, a partir de algodão orgânico no \"admirável 2020\".'",
+      "no other print"
+    ],
+    "likely_doubts": [
+      "size and fit",
+      "what the note says"
+    ],
+    "tip": "The note on the chest tells its own story: designed in Porto and made in Barcelos from organic cotton.",
+    "facts": [
+      "The printed note says it is genderless, designed in Porto and made in Barcelos from organic cotton.",
+      "Its fit, measurements, fabric weight and whether it is see-through are not recorded. Never use those details from the other white tee, which is a different product.",
+      "In English, the note says: \"This is a genderless t-shirt, designed in Porto and made in Barcelos from organic cotton in the 'admirable 2020'.\""
+    ]
+  },
+  "cork-pocket-knit-black": {
+    "critical_details": [
+      "black sweatshirt with a ribbed neckline",
+      "a black cork leather strip on the chest pocket",
+      "a patch pocket on the chest, with the cork leather strip along its top edge"
+    ],
+    "likely_doubts": [
+      "size and fit",
+      "warmth"
+    ],
+    "tip": "The same cork pocket detail as the tee, on a heavier knit for colder days.",
+    "pairs_with": [
+      "bcork-flat-cap"
+    ],
+    "facts": [
+      "Organic cotton.",
+      "The warmer layer for colder days.",
+      "A black sweatshirt. The cuffs and hem are ribbed and 7 cm deep.",
+      "The design is genderless, with separate women's and men's fits. Anyone can choose either fit. Which fit this listing is, and the measurements for each fit, are not recorded."
+    ]
+  },
+  "cork-baseball-cap": {
+    "critical_details": [
+      "black baseball cap",
+      "the crown is black cotton fabric, never cork leather",
+      "a large stitched S on the front",
+      "black cork leather visor with four lines of stitching, and a black cork leather top button"
+    ],
+    "likely_doubts": [
+      "fit",
+      "whether cork is stiff"
+    ],
+    "tip": "Handmade in Romariz, in the north of Portugal: a cotton crown with a black cork leather visor.",
+    "pairs_with": [
+      "cork-pocket-tee-black"
+    ],
+    "facts": [
+      "Unisex. One size, with an adjustable black cork leather closure at the back. The smallest and largest head sizes it fits are not recorded.",
+      "A structured five-panel cap. The crown is 100% cotton. The visor, top button and adjustable closure are black cork leather."
+    ]
+  },
+  "bcork-flat-cap": {
+    "critical_details": [
+      "dark charcoal flat cap",
+      "fabric with a subtle cork-speckled texture"
+    ],
+    "likely_doubts": [
+      "size",
+      "how the B.CORK fabric looks up close"
+    ],
+    "tip": "Made by Mr. Jose Baiao at Chapelaria Centro da Moda, the oldest hat shop in Porto, open since 1897.",
+    "pairs_with": [
+      "sobri-tee-white"
+    ],
+    "facts": [
+      "Unisex."
+    ]
+  },
+  "cork-card-holder": {
+    "critical_details": [
+      "slim black cork card holder",
+      "embossed SOBRI mark",
+      "visible light speckles in the cork"
+    ],
+    "likely_doubts": [
+      "how many cards fit",
+      "size"
+    ],
+    "tip": "Each SOBRI mark was heat-branded by hand in Barcelos.",
+    "pairs_with": [
+      "cork-zip-wallet"
+    ],
+    "dimensions": "10.5 cm wide and 8 cm high",
+    "facts": [
+      "The card holder is handcrafted in Milheiros de Poiares. Its SOBRI mark is heat-branded by hand in Barcelos, a different place.",
+      "Not waterproof. Cork leather protects the contents from a little water, can take some water, and dries afterwards.",
+      "Four outside slots and a main pocket, for cards and cash. How many cards it holds is not recorded."
+    ]
+  },
+  "cork-zip-wallet": {
+    "critical_details": [
+      "black cork zip wallet",
+      "a front card pocket with an embossed SOBRI mark",
+      "light speckles in the cork",
+      "a dark zip along the top",
+      "capacity is not recorded: do not say what fits inside (coins, cash, phone or passport) beyond the front card pocket"
+    ],
+    "likely_doubts": [
+      "size",
+      "what fits inside"
+    ],
+    "tip": "Handcrafted in Milheiros de Poiares. The front pocket holds the cards you use every day.",
+    "pairs_with": [
+      "cork-card-holder"
+    ],
+    "dimensions": "11 cm wide and 9 cm high",
+    "facts": [
+      "Not waterproof. Cork leather protects the contents from a little water, can take some water, and dries afterwards."
+    ]
+  },
+  "cork-notebook-sleeve": {
+    "critical_details": [
+      "black cork sleeve wrapping an A5 notebook",
+      "light speckles in the cork"
+    ],
+    "likely_doubts": [
+      "which notebooks fit"
+    ],
+    "tip": "It wraps a standard A5 notebook, and you keep the sleeve when the notebook is full.",
+    "pairs_with": [
+      "cork-desk-pad"
+    ],
+    "dimensions": null
+  },
+  "cork-desk-pad": {
+    "critical_details": [
+      "large flat black cork desk pad",
+      "rounded corners",
+      "small SOBRI mark"
+    ],
+    "likely_doubts": [
+      "size on the desk",
+      "how it looks next to a laptop"
+    ],
+    "tip": "Large enough to sit under an open laptop.",
+    "pairs_with": [
+      "cork-mouse-pad",
+      "cork-notebook-sleeve"
+    ],
+    "dimensions": null,
+    "facts": [
+      "No medical or ergonomic benefits are claimed: it is simply an elegant desk pad in a natural material."
+    ]
+  },
+  "cork-mouse-pad": {
+    "critical_details": [
+      "small black cork mouse pad"
+    ],
+    "likely_doubts": [
+      "surface feel"
+    ],
+    "tip": "A small piece of cork under the hand all day.",
+    "pairs_with": [
+      "cork-desk-pad"
+    ],
+    "dimensions": null,
+    "facts": [
+      "No medical or ergonomic benefits are claimed: it is simply an elegant mouse pad in a natural material."
+    ]
+  },
+  "cork-bar-stool": {
+    "critical_details": [
+      "bar stool with a dark expanded-cork seat set in a dark wood frame",
+      "a low wood backrest",
+      "black steel Z-shaped base"
+    ],
+    "likely_doubts": [
+      "counter height",
+      "how it looks in a kitchen"
+    ],
+    "tip": "These are the stools at the kitchen counter of the SOBRI Cork House in Porto.",
+    "pairs_with": [
+      "cork-bowl",
+      "cork-coasters"
+    ],
+    "dimensions": "42 cm wide, 90 cm high and 48 cm deep, with the seat at 60 cm",
+    "facts": [
+      "The seat is 60 cm high. The whole stool, including the backrest, is 90 cm high."
+    ]
+  },
+  "cork-bench": {
+    "critical_details": [
+      "bench with a thick dark-brown expanded-cork seat",
+      "black steel frame",
+      "a black mesh shelf underneath"
+    ],
+    "likely_doubts": [
+      "size in an entrance or hall",
+      "how it looks in the room"
+    ],
+    "tip": "Expanded cork is bound only by the cork's own resin, with no glue.",
+    "pairs_with": [
+      "cork-bowl"
+    ],
+    "dimensions": "100 cm wide, 50 cm high and 35 cm deep",
+    "facts": [
+      "An indoor bench, not made for outdoor use."
+    ]
+  },
+  "cork-bowl": {
+    "critical_details": [
+      "round dark-brown expanded-cork bowl with a coarse granular texture"
+    ],
+    "likely_doubts": [
+      "size",
+      "what it is for"
+    ],
+    "tip": "Cut from a solid block of expanded cork on a CNC machine in Benedita.",
+    "pairs_with": [
+      "cork-coasters"
+    ],
+    "dimensions": null
+  },
+  "cork-coasters": {
+    "critical_details": [
+      "thick round dark-brown expanded-cork coasters, set of four"
+    ],
+    "likely_doubts": [
+      "thickness"
+    ],
+    "tip": "Expanded cork was discovered by accident in 1891, in a New York factory.",
+    "pairs_with": [
+      "cork-bowl",
+      "cork-bar-stool"
+    ],
+    "dimensions": null
+  },
+  "_facts_source": "facts: the founder's answers, from labelling replies and the brand interview"
+}

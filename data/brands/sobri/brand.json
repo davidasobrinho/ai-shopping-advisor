@@ -1,0 +1,75 @@
+{
+  "name": "SOBRI",
+  "origin": "Porto, Portugal",
+  "voice": "Calm, warm and precise, like a craftsperson in a small Porto studio. Short sentences. Specific about materials and makers. Never salesy, never exclamation marks, never emojis.",
+  "courtesy": {
+    "_about": "Prototype defaults. The code is an example: a real one must exist in the store before code_ready is true.",
+    "enabled": true,
+    "max_percent": 10,
+    "code": "EXAMPLE10",
+    "code_ready": true,
+    "moments": {
+      "occasion": "A gift for a meaningful moment the shopper shared, such as a wedding or a new home",
+      "second_try": "The shopper came back to try again after a previous piece did not work out"
+    },
+    "never_when": [
+      "a problem is open: the team decides any goodwill gesture",
+      "the shopper asks for a discount",
+      "the shopper hesitates about the price",
+      "the product is already in the bag"
+    ]
+  },
+  "never_say": [
+    "limited-time offers or urgency",
+    "health or environmental claims beyond what the product knowledge states",
+    "comments about the shopper's body"
+  ],
+  "returns_policy": "30-day returns (prototype placeholder, not SOBRI's published policy)",
+  "model_photo": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d0fd4c6-e954-4a52-936f-17bf5d299893_1676x2386.png",
+  "room_photo": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff12cdf52-f9af-4c21-b45d-5f2648cbe08e_1200x801.jpeg",
+  "brand_stories": [
+    "Cork is stripped from the cork oak every nine years without cutting the tree down.",
+    "Expanded cork was discovered by accident in 1891, when a cylinder of cork granules rolled into a brazier at a New York factory and fused into one block overnight.",
+    "Every SOBRI mark on the cork leather pieces was heat-branded by hand.",
+    "SOBRI spent more than two years testing cork leather suppliers before choosing SEDACOR.",
+    "SOBRI designs timeless, minimalist, genderless pieces, made in Portugal.",
+    "SOBRI shares where its products are made, how, by whom, and where each raw material comes from.",
+    "SOBRI works with cork in different forms, including cork leather, B.CORK and expanded cork.",
+    "The cork bench was first designed for the SOBRI Cork House."
+  ],
+  "models": {
+    "_note": "Brand models for the Tasting. A genderless brand offers both; the shopper chooses once. height and wears: from the brand, the same for all its photos of men and all its photos of women (null = unknown, and the advisor says so). The size is only shown with a real photo of a piece that comes in sizes.",
+    "man": {
+      "photo": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38d20229-463d-460a-a9e1-ef52118862be_3336x4794.png",
+      "label": "On a man",
+      "height": "1.80 m",
+      "wears": "M"
+    },
+    "woman": {
+      "photo": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d0fd4c6-e954-4a52-936f-17bf5d299893_1676x2386.png",
+      "label": "On a woman",
+      "height": "1.63 m",
+      "wears": "S"
+    }
+  },
+  "size_chart": {
+    "_note": "Garment measurements per size, in cm, from the brand. Each chart lists the products it covers. half_ means laid flat. null = unknown, and the advisor says so.",
+    "tees": {
+      "_source": "The brand's measurement sheet for the SOBRI T-shirt.",
+      "applies_to": [
+        "cork-pocket-tee-black",
+        "sobri-tee-white"
+      ],
+      "tolerance_cm": 1.5,
+      "sizes": {
+        "XS": { "length": 70, "half_chest": 47, "half_waist": 46, "half_hem": 47, "neck_width": 17.5, "front_neck_drop": 11.9, "back_neck_drop": 3, "armhole_depth": 24, "shoulder_seam": 10.5, "sleeve_outside": 19.5, "sleeve_inside": 5.5, "half_sleeve": 18.5, "half_sleeve_hem": 16.6 },
+        "S": { "length": 72, "half_chest": 49.5, "half_waist": 48.5, "half_hem": 49.5, "neck_width": 18, "front_neck_drop": 12.2, "back_neck_drop": 3, "armhole_depth": 25, "shoulder_seam": 11.5, "sleeve_outside": 21.5, "sleeve_inside": 6.5, "half_sleeve": 19.5, "half_sleeve_hem": 17.3 },
+        "M": { "length": 74, "half_chest": 52, "half_waist": 51, "half_hem": 52, "neck_width": 18.5, "front_neck_drop": 12.5, "back_neck_drop": 3, "armhole_depth": 26, "shoulder_seam": 12.5, "sleeve_outside": 23.5, "sleeve_inside": 7.5, "half_sleeve": 20.5, "half_sleeve_hem": 18 },
+        "L": { "length": 76, "half_chest": 54.5, "half_waist": 53.5, "half_hem": 54.5, "neck_width": 19, "front_neck_drop": 12.8, "back_neck_drop": 3, "armhole_depth": 27, "shoulder_seam": 13.5, "sleeve_outside": 25.5, "sleeve_inside": 8.5, "half_sleeve": 21.5, "half_sleeve_hem": 18.7 },
+        "XL": { "length": 78, "half_chest": 57, "half_waist": 56, "half_hem": 57, "neck_width": 19.5, "front_neck_drop": 13.1, "back_neck_drop": 3, "armhole_depth": 28, "shoulder_seam": 14.5, "sleeve_outside": 27.5, "sleeve_inside": 9.5, "half_sleeve": 22.5, "half_sleeve_hem": 19.4 },
+        "XXL": { "length": 80, "half_chest": 59.5, "half_waist": 58.5, "half_hem": 59.5, "neck_width": 20, "front_neck_drop": 13.4, "back_neck_drop": 3, "armhole_depth": 29, "shoulder_seam": 15.5, "sleeve_outside": 29.5, "sleeve_inside": 10.5, "half_sleeve": 23.5, "half_sleeve_hem": 20.1 }
+      }
+    },
+    "knit": null
+  }
+}

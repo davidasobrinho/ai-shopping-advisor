@@ -1,0 +1,3 @@
+GEMINI_API_KEY=
+# Blocks paid AI calls on this computer, unless an eval has an agreed budget.
+TEST_LOCK=on

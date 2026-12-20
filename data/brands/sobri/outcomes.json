@@ -1,0 +1,131 @@
+{
+  "_about": "ILLUSTRATIVE SAMPLE HISTORY for the prototype demo. These are not real orders. In a live product, these records would come from returns, exchanges and the post-delivery check.",
+  "records": [
+    {
+      "handle": "cork-bar-stool",
+      "need": "kitchen counter",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "kitchen counter",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "kitchen counter",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "kitchen counter",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "dining table",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too high for a dining table"
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "dining table",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too high for a dining table"
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "dining table",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too high for a dining table"
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "dining table",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too high for a dining table"
+    },
+    {
+      "handle": "cork-bar-stool",
+      "need": "dining table",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "everyday cards",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "everyday cards",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "everyday cards",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "everyday cards",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "everyday cards",
+      "choice": "as listed",
+      "outcome": "kept",
+      "reason": ""
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "full travel wallet with passport",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too small for a passport"
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "full travel wallet with passport",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too small for a passport"
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "full travel wallet with passport",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too small for a passport"
+    },
+    {
+      "handle": "cork-zip-wallet",
+      "need": "full travel wallet with passport",
+      "choice": "as listed",
+      "outcome": "returned",
+      "reason": "too small for a passport"
+    }
+  ]
+}

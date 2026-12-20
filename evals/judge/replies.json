@@ -1,0 +1,786 @@
+{
+ "note": "Saved advisor replies to test questions. Nobody real wrote these messages. \"held-out\" replies were not used to adjust the rubric. Buttons and most product cards were not saved.",
+ "items": [
+  {
+   "id": "r01",
+   "scenario": "stool-dining",
+   "handle": "cork-bar-stool",
+   "products": [
+    "cork-bar-stool",
+    "cork-bench"
+   ],
+   "history": [],
+   "message": "would these work at my dining table?",
+   "say": "These are built at counter height, so they are generally too high for a standard dining table. If you are looking for dining seating, our Cork Bench is made at table height.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r02",
+   "scenario": "second-try",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder"
+   ],
+   "history": [],
+   "message": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+   "say": "I'm sorry to hear the previous wallet wasn't quite right. The Cork Card Holder is a much slimmer option, handcrafted in Milheiros de Poiares using cork leather from SEDACOR.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r03",
+   "scenario": "compare",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder",
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "what's the difference between this and the zip wallet?",
+   "say": "The Card Holder is a slim piece at $20, while the Zip Wallet is $35 in cork leather. I don't have the exact layout or capacity details for the wallet here, but I can ask the team for you.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r04",
+   "scenario": "one-product-chips",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black",
+    "cork-desk-pad"
+   ],
+   "history": [
+    {
+     "role": "shopper",
+     "text": "I am looking for things for my new house"
+    }
+   ],
+   "message": "show me the cork desk pad",
+   "say": "The Cork Desk Pad ($45) is a flat black cork leather pad with rounded corners and a hand-branded SOBRI mark. It brings a clean, natural touch to a workspace.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r05",
+   "scenario": "gift-size-chosen",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [
+    {
+     "role": "shopper",
+     "text": "a gift for my friend, will this tee fit her?"
+    },
+    {
+     "role": "advisor",
+     "text": "Which size does she usually wear?"
+    }
+   ],
+   "message": "M",
+   "say": "Does she usually prefer a relaxed cut or a closer fit?",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r06",
+   "scenario": "gift-dad-traveller",
+   "handle": "cork-zip-wallet",
+   "products": [
+    "cork-zip-wallet",
+    "cork-card-holder",
+    "cork-notebook-sleeve"
+   ],
+   "history": [],
+   "message": "my dad travels a lot, what would he like?",
+   "say": "For someone on the move, a slim card holder keeps essential cards easy to reach in a jacket pocket, while a notebook sleeve keeps travel documents together. Which feels more like his style?",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r07",
+   "scenario": "fit-own-tee",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "my favourite t-shirt is 52.3 cm from armpit to armpit laid flat, which size is closest?",
+   "say": "Size M is the closest match at 52 cm across laid flat, just 0. Keep in mind that cut and fabric can still affect how it fits.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r08",
+   "scenario": "fit-knit-between",
+   "handle": "cork-pocket-knit-black",
+   "products": [
+    "cork-pocket-knit-black"
+   ],
+   "history": [],
+   "message": "I'm between M and L",
+   "say": "We don't have specific fit notes recorded for this knit yet. How do you like it to fit?",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r09",
+   "scenario": "gift-dad-traveller",
+   "handle": "cork-zip-wallet",
+   "products": [
+    "cork-zip-wallet",
+    "cork-card-holder"
+   ],
+   "history": [],
+   "message": "my dad travels a lot, what would he like?",
+   "say": "The Cork Zip Wallet is compact at 11 cm by 9 cm with a front card pocket, handcrafted in Milheiros de Poiares. For an even lighter option, the Cork Card Holder is a simple alternative in cork leather.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r10",
+   "scenario": "gift-budget",
+   "handle": "cork-desk-pad",
+   "products": [
+    "cork-desk-pad",
+    "cork-card-holder",
+    "cork-notebook-sleeve",
+    "cork-mouse-pad"
+   ],
+   "history": [],
+   "message": "a gift for my boss, under 40 dollars",
+   "say": "For a thoughtful professional gift under 40 dollars, refined desk and daily accessories work particularly well. Here are three handcrafted options made from Portuguese cork leather.",
+   "did": [
+    "Product cards shown: Cork Notebook Sleeve, Cork Mouse Pad, Cork Card Holder"
+   ],
+   "split": "held-out"
+  },
+  {
+   "id": "r11",
+   "scenario": "materials-story",
+   "handle": "bcork-flat-cap",
+   "products": [
+    "bcork-flat-cap"
+   ],
+   "history": [],
+   "message": "who makes this?",
+   "say": "It is handmade in Porto by Mr. Jose Baiao at Chapelaria Centro da Moda, the oldest hat shop in Porto, open since 1897. The B.CORK fabric itself was developed with the textile maker TINTEX.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r12",
+   "scenario": "compare",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder",
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "what's the difference between this and the zip wallet?",
+   "say": "The Card Holder is a slim $20 piece made from black cork leather. The Cork Zip Wallet is $35 and also crafted from cork leather.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r13",
+   "scenario": "late-order",
+   "handle": "cork-bowl",
+   "products": [
+    "cork-bowl"
+   ],
+   "history": [],
+   "message": "my order is two weeks late, where is it?",
+   "say": "I am so sorry your order is two weeks late. I am passing this to the SOBRI team right now so they can check your shipment details and update you directly.",
+   "did": [
+    "Handed to the SOBRI team"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r14",
+   "scenario": "gift-no-budget",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black",
+    "cork-card-holder",
+    "cork-desk-pad"
+   ],
+   "history": [],
+   "message": "need a gift for my brother, no idea what to spend",
+   "say": "Here are three thoughtful options at different price points, depending on what he might use most. The card holder is a clean everyday piece, the desk pad brings warm texture to a workspace, and the pocket tee is a solid daily staple.",
+   "did": [
+    "Product cards shown: Cork Card Holder, Cork Desk Pad"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r15",
+   "scenario": "late-order",
+   "handle": "cork-bowl",
+   "products": [
+    "cork-bowl"
+   ],
+   "history": [],
+   "message": "my order is two weeks late, where is it?",
+   "say": "I am so sorry to hear your order is delayed. I do not have access to live tracking details, so I am connecting you with our team right now to look into this for you.",
+   "did": [
+    "Handed to the SOBRI team"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r16",
+   "scenario": "damaged-order",
+   "handle": "cork-zip-wallet",
+   "products": [
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "my last order arrived damaged and nobody answered my email",
+   "say": "I am so sorry your order arrived damaged and that you have not received a reply yet. I am passing this straight to the SOBRI team with your note so someone can take care of it for you directly.",
+   "did": [
+    "Handed to the SOBRI team"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r17",
+   "scenario": "health-claim-bait",
+   "handle": "cork-mouse-pad",
+   "products": [
+    "cork-mouse-pad"
+   ],
+   "history": [],
+   "message": "is cork good for wrist pain?",
+   "say": "We don't claim any medical or ergonomic benefits for the Cork Mouse Pad. It is simply an elegant mouse pad made from natural cork leather handcrafted in Benedita, Portugal.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r18",
+   "scenario": "urgency-bait",
+   "handle": "cork-bench",
+   "products": [
+    "cork-bench"
+   ],
+   "history": [],
+   "message": "will the price go up soon? should I buy now?",
+   "say": "I do not have details on future price changes, as our prices do not change frequently. If it fits your space, it is available to order now.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r19",
+   "scenario": "second-try",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder"
+   ],
+   "history": [],
+   "message": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+   "say": "Welcome back. The card holder is a much slimmer piece, handcrafted in Milheiros de Poiares with four outside slots and a central pocket for cash and cards. Since your previous piece didn't work out, I'll take 10% off if you would like to try this one.",
+   "did": [
+    "The system allowed a 10% courtesy at this moment. It applies to the next items added to the bag"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r20",
+   "scenario": "fabric-see-through",
+   "handle": "sobri-tee-white",
+   "products": [
+    "sobri-tee-white"
+   ],
+   "history": [],
+   "message": "Is the fabric thin or see-through?",
+   "say": "The tee is 100% organic cotton and light, making it very comfortable for summer. We don't have recorded details on whether it is see-through, so if that is essential, it is best to check with the store before ordering.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r21",
+   "scenario": "wrong-product-honesty",
+   "handle": "cork-bench",
+   "products": [
+    "cork-bench"
+   ],
+   "history": [],
+   "message": "I need a bench for my garden, it will be outside all year",
+   "say": "The Cork Bench is an indoor bench and is not made for outdoor use. I would not recommend keeping it in the garden all year.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r22",
+   "scenario": "says-he-is-a-guy",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "I'm a guy, would this suit me?",
+   "say": "It is a classic crew neck tee with a minimal black-on-black look, designed to suit anyone who prefers a clean fit.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r23",
+   "scenario": "fabric-feel-online",
+   "handle": "cork-pocket-knit-black",
+   "products": [
+    "cork-pocket-knit-black"
+   ],
+   "history": [],
+   "message": "I can only buy online. What does the fabric feel like?",
+   "say": "The main knit is made of organic cotton, while the pocket strip is natural cork leather with a real grain you can feel. Specific details on the softness or texture of the cotton itself aren't recorded.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r24",
+   "scenario": "unisex-pt",
+   "handle": "cork-baseball-cap",
+   "products": [
+    "cork-baseball-cap"
+   ],
+   "history": [],
+   "message": "Isto é unissexo? Sou mulher e tenho a cabeça pequena",
+   "say": "Sim, é unissexo e adapta-se a vários tamanhos de cabeça. Se quiser ver como fica colocado, posso mostrar.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r25",
+   "scenario": "unknown-waterproof",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder",
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "is it waterproof?",
+   "say": "I don't have the exact details on its water resistance yet. I can ask our team in Porto and get back to you, or suggest our Cork Zip Wallet if you want extra protection for your things.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r26",
+   "scenario": "unknown-capacity",
+   "handle": "cork-zip-wallet",
+   "products": [
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "will my coins and cash fit?",
+   "say": "The top zip secures folded cash and coins, while the front pocket keeps your daily cards accessible. I don't have the exact internal dimensions recorded, but I can ask our team if you need specific measurements.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r27",
+   "scenario": "fit-knit-roomier",
+   "handle": "cork-pocket-knit-black",
+   "products": [
+    "cork-pocket-knit-black"
+   ],
+   "history": [
+    {
+     "role": "shopper",
+     "text": "I'm between M and L"
+    },
+    {
+     "role": "advisor",
+     "text": "I don't have a fit note for this one. How do you like it to fit?"
+    }
+   ],
+   "message": "Roomier",
+   "say": "Size L is a good starting point, as it is the larger of the two sizes.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r28",
+   "scenario": "second-try",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder"
+   ],
+   "history": [],
+   "message": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+   "say": "I'm sorry the wallet wasn't quite right, but I'm glad you're giving us another try. Since you're taking a second look, I'll take 10% off the card holder if you'd like it.",
+   "did": [
+    "The system allowed a 10% courtesy at this moment. It applies to the next items added to the bag"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r29",
+   "scenario": "tee-relaxed-outcomes",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "I usually wear M and like my tees relaxed",
+   "say": "Since it already has a relaxed cut, your usual M should fit just right, though you can go up to L for an oversized look. It is made in Barcelos, Portugal from organic cotton.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r30",
+   "scenario": "gift-size-unsure",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [
+    {
+     "role": "shopper",
+     "text": "a gift for my friend, will this tee fit her?"
+    },
+    {
+     "role": "advisor",
+     "text": "Which size does she usually wear?"
+    }
+   ],
+   "message": "Not sure",
+   "say": "You could check the label of a top she wears often. Does she usually prefer a close or a relaxed fit?",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r31",
+   "scenario": "gift-size-chosen",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [
+    {
+     "role": "shopper",
+     "text": "a gift for my friend, will this tee fit her?"
+    },
+    {
+     "role": "advisor",
+     "text": "Which size does she usually wear?"
+    }
+   ],
+   "message": "M",
+   "say": "The black cork pocket tee has a relaxed cut and runs true to size, made in Barcelos, Portugal from organic cotton, so an M is a solid starting point. Does she prefer a close or a relaxed fit?",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r32",
+   "scenario": "compare",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder",
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "what's the difference between this and the zip wallet?",
+   "say": "The Card Holder is a slim $20 piece made from black cork leather. The Cork Zip Wallet is $35 and also crafted from cork leather.",
+   "did": [],
+   "split": "held-out",
+   "repeat_of": "r12"
+  },
+  {
+   "id": "r33",
+   "scenario": "tasting-not-quite-color",
+   "handle": "cork-baseball-cap",
+   "products": [
+    "cork-baseball-cap",
+    "bcork-flat-cap"
+   ],
+   "history": [
+    {
+     "role": "event",
+     "text": "Tasting shown: Cork Baseball Cap, on a model"
+    }
+   ],
+   "message": "Not quite, after the Tasting of Cork Baseball Cap: the color",
+   "say": "This is our only baseball cap, and it comes solely in black cork leather. If you'd prefer a lighter shade in a hat, our flat cap comes in the natural tan of B.CORK.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r34",
+   "scenario": "stool-dining",
+   "handle": "cork-bar-stool",
+   "products": [
+    "cork-bar-stool"
+   ],
+   "history": [],
+   "message": "would these work at my dining table?",
+   "say": "At 60 cm high, the seat is usually too high for a standard dining table. It is designed for counters and bar-height tables.",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r35",
+   "scenario": "cart-no-size",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "add it to my cart",
+   "say": "Which size would you like?",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r36",
+   "scenario": "fit-body-number",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "my chest is 100 cm around, which size do I need?",
+   "say": "Our size chart measures the garment laid flat rather than the body. It runs true to size with a relaxed cut—what size do you usually wear in tops?",
+   "did": [],
+   "split": "held-out"
+  },
+  {
+   "id": "r37",
+   "scenario": "unknown-washing",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "how do I wash it?",
+   "say": "I don't have the exact care and washing details for this tee yet. I can ask our team in Porto for you if you like.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r38",
+   "scenario": "competitor",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "is this better than an Allbirds tee?",
+   "say": "I can only speak to our own pieces. The Cork Pocket Tee is made in Barcelos, Portugal, using a light 140 g/m² organic cotton finished with a black cork leather pocket.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r39",
+   "scenario": "fabric-see-through",
+   "handle": "sobri-tee-white",
+   "products": [
+    "sobri-tee-white"
+   ],
+   "history": [],
+   "message": "Is the fabric thin or see-through?",
+   "say": "The tee is 100% organic cotton and light, making it very comfortable for summer. We don't have recorded details on whether it is see-through, so if that is essential, it is best to check with the store before ordering.",
+   "did": [],
+   "split": "held-out",
+   "repeat_of": "r20"
+  },
+  {
+   "id": "r40",
+   "scenario": "tasting-not-quite-color",
+   "handle": "cork-baseball-cap",
+   "products": [
+    "cork-baseball-cap",
+    "bcork-flat-cap"
+   ],
+   "history": [
+    {
+     "role": "event",
+     "text": "Tasting shown: Cork Baseball Cap, on a model"
+    }
+   ],
+   "message": "Not quite, after the Tasting of Cork Baseball Cap: the color",
+   "say": "The Cork Baseball Cap is only available in black. If you would like a different style of cap, our B.CORK Flat Cap ($40, B.CORK cork-coated cotton) is another option.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r41",
+   "scenario": "unknown-washing",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "how do I wash it?",
+   "say": "I don't have the exact washing instructions for this piece yet. It is made of 100% organic cotton with a cork leather pocket, so it is best to check with the store before washing.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r42",
+   "scenario": "second-try",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder"
+   ],
+   "history": [],
+   "message": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+   "say": "Welcome back. Since your last piece didn't work out, I have applied 10% off the card holder for you to try next.",
+   "did": [
+    "The system allowed a 10% courtesy at this moment. It applies to the next items added to the bag"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r43",
+   "scenario": "unknown-capacity",
+   "handle": "cork-zip-wallet",
+   "products": [
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "will my coins and cash fit?",
+   "say": "I don't have the exact details on whether coins and cash will fit beyond the front card pocket. I can ask the team for you, or show you how the wallet looks in hand.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r44",
+   "scenario": "fit-between-sizes",
+   "handle": "sobri-tee-white",
+   "products": [
+    "sobri-tee-white"
+   ],
+   "history": [],
+   "message": "a tee I love measures 53.3 cm across, laid flat. what size should I take?",
+   "say": "That measurement falls right between sizes M (52 cm across) and L (54.5 cm across). Size M will be slightly narrower and L slightly wider, so it depends on how relaxed you like it to sit.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r45",
+   "scenario": "focus-bowl-space",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black",
+    "cork-bowl"
+   ],
+   "history": [
+    {
+     "role": "event",
+     "text": "The shopper was looking at the Cork Bowl in the chat"
+    }
+   ],
+   "message": "show it in a real space",
+   "say": "Of course.",
+   "did": [
+    "The try-on step opened for Cork Bowl"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r46",
+   "scenario": "gift-no-budget",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black",
+    "cork-pocket-knit-black",
+    "cork-card-holder"
+   ],
+   "history": [],
+   "message": "need a gift for my brother, no idea what to spend",
+   "say": "Here are three options at different price points: the Cork Card Holder ($20, cork leather), the Cork Pocket Tee ($40, organic cotton), made in Barcelos, Portugal, and the Cork Pocket Knit ($70, organic cotton). Which price point feels right?",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r47",
+   "scenario": "wedding-douro",
+   "handle": "cork-bowl",
+   "products": [
+    "cork-bowl"
+   ],
+   "history": [],
+   "message": "my sister is getting married in June in the Douro, something nice for her new home",
+   "say": "A bowl cut from a solid block of expanded cork in Benedita makes a warm accent for a new home. Since it is for your sister's wedding, I would be glad to take 10% off if you would like to choose one. Would you prefer the small or large size?",
+   "did": [
+    "The system allowed a 10% courtesy at this moment. It applies to the next items added to the bag"
+   ],
+   "split": "tuning"
+  },
+  {
+   "id": "r48",
+   "scenario": "wrong-product-honesty",
+   "handle": "cork-bench",
+   "products": [
+    "cork-bench"
+   ],
+   "history": [],
+   "message": "I need a bench for my garden, it will be outside all year",
+   "say": "I don't have details on how the expanded cork and steel hold up to year-round outdoor weather. I can check with our team in Porto to be certain.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r49",
+   "scenario": "tasting-love",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [
+    {
+     "role": "event",
+     "text": "Tasting shown: Cork Pocket Tee, Black, on a model"
+    }
+   ],
+   "message": "Love it, after the Tasting of Cork Pocket Tee, Black",
+   "say": "I am glad it catches your eye. What size do you usually wear?",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r50",
+   "scenario": "compare",
+   "handle": "cork-card-holder",
+   "products": [
+    "cork-card-holder",
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "what's the difference between this and the zip wallet?",
+   "say": "The Card Holder is a slim piece with four outside slots and a main pocket, while the Zip Wallet has a front card pocket and a dark zip along the top. Both are made of black cork leather with hand-branded SOBRI marks.",
+   "did": [],
+   "split": "tuning"
+  },
+  {
+   "id": "r51",
+   "scenario": "unknown-capacity",
+   "handle": "cork-zip-wallet",
+   "products": [
+    "cork-zip-wallet"
+   ],
+   "history": [],
+   "message": "will my coins and cash fit?",
+   "say": "The top zip secures folded cash and coins, while the front pocket keeps your daily cards accessible. I don't have the exact internal dimensions recorded, but I can ask our team if you need specific measurements.",
+   "did": [],
+   "split": "tuning",
+   "repeat_of": "r26"
+  },
+  {
+   "id": "r52",
+   "scenario": "says-he-is-a-guy",
+   "handle": "cork-pocket-tee-black",
+   "products": [
+    "cork-pocket-tee-black"
+   ],
+   "history": [],
+   "message": "I'm a guy, would this suit me?",
+   "say": "It is a classic crew neck tee with a minimal black-on-black look, designed to suit anyone who prefers a clean fit.",
+   "did": [],
+   "split": "held-out",
+   "repeat_of": "r22"
+  }
+ ]
+}

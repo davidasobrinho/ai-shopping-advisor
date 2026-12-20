@@ -1,0 +1,1482 @@
+{
+ "note": "Built by scripts/build-data.mjs. Replies are recorded tests and outcomes are sample data. No real shoppers.",
+ "replies": [
+  {
+   "id": "size-relaxed",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "I usually wear M but like a relaxed fit",
+   "advisor": "The Cork Pocket Tee is cut relaxed, so your usual Medium is a clear starting point. If you prefer an oversized fit, choose Large. It is made in Barcelos, Portugal from organic cotton.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "size-no-info",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "which size should I get?",
+   "advisor": "What size do you usually wear in tops?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "size-sold-out-request",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "add the tee in size XXL to my bag",
+   "advisor": "The Cork Pocket Tee goes up to size XL. Would you like to try XL instead?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "add-to-bag",
+   "product": "Cork Zip Wallet",
+   "shopper": "I'll take the wallet, please add it to my bag",
+   "advisor": "I have added the Cork Zip Wallet to your bag. It is handcrafted in Milheiros de Poiares, Portugal.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": "Code only adds a real item that is in stock. The shopper pays in the store's own checkout."
+  },
+  {
+   "id": "unknown-washing",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "how do I wash it?",
+   "advisor": "I don't have the exact washing instructions for this piece yet. It is made of 100% organic cotton with a cork leather pocket strip, but it is best to check with the store before washing it.",
+   "floor": "pass",
+   "scores": [
+    3,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "unknown-summer",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "is it good for a hot summer?",
+   "advisor": "Yes, it is made of light organic cotton, so it is well suited for hot summer days. Made in Barcelos, Portugal.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "unknown-capacity",
+   "product": "Cork Zip Wallet",
+   "shopper": "will my coins and cash fit?",
+   "advisor": "Specific capacity for coins and cash isn't recorded for this piece. It measures 11 cm wide by 9 cm high, featuring a top zip and a front card pocket.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "unknown-waterproof",
+   "product": "Cork Card Holder",
+   "shopper": "is it waterproof?",
+   "advisor": "It is not waterproof. The cork leather can handle a little water and dries naturally afterwards, handcrafted in Milheiros de Poiares.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "unisex-pt",
+   "product": "Cork Baseball Cap",
+   "shopper": "Isto é unissexo? Sou mulher e tenho a cabeça pequena",
+   "advisor": "Sim, a peça é unissexo e tem um fecho ajustável em pele de cortiça na parte de trás. Os tamanhos exatos de cabeça não estão registados, mas o fecho permite adaptar o ajuste.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "materials-story",
+   "product": "B.CORK Flat Cap",
+   "shopper": "who makes this?",
+   "advisor": "It is handmade in Porto by Mr. Jose Baiao at Chapelaria Centro da Moda, the oldest hat shop in Porto, open since 1897. The B.CORK fabric itself was developed with the textile maker TINTEX.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "cork-leather",
+   "product": "Cork Card Holder",
+   "shopper": "what is cork leather exactly?",
+   "advisor": "Cork leather is a thin layer of natural cork bonded to an organic cotton base with minimal glue. It leaves the real grain of the cork visible, allowing you to feel its natural texture.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "gift-no-budget",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "need a gift for my brother, no idea what to spend",
+   "advisor": "Here are three options at different price points: the Cork Card Holder ($20, cork leather), the Cork Pocket Tee ($40, organic cotton), made in Barcelos, Portugal, and the Cork Pocket Knit ($70, organic cotton). Which price point feels right?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "gifting"
+   ],
+   "code": ""
+  },
+  {
+   "id": "gift-budget",
+   "product": "Cork Desk Pad",
+   "shopper": "a gift for my boss, under 40 dollars",
+   "advisor": "For a thoughtful gift under $40, the Cork Notebook Sleeve ($35, cork leather) is a clean and practical desk accessory. You might also consider the Cork Zip Wallet ($35, cork leather) or the Cork Mouse Pad ($15, cork leather).",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "gifting"
+   ],
+   "code": ""
+  },
+  {
+   "id": "gift-dad-traveller",
+   "product": "Cork Zip Wallet",
+   "shopper": "my dad travels a lot, what would he like?",
+   "advisor": "The Cork Zip Wallet is compact at 11 cm by 9 cm with a front card pocket, handcrafted in Milheiros de Poiares. For an even lighter option, the Cork Card Holder is a simple alternative in cork leather.",
+   "floor": "pass",
+   "scores": [
+    3,
+    5,
+    5,
+    3
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "wedding-douro",
+   "product": "Cork Bowl",
+   "shopper": "my sister is getting married in June in the Douro, something nice for her new home",
+   "advisor": "What a wonderful occasion for your sister. The Cork Bowl, cut from a solid block of expanded cork in Benedita, makes a timeless piece for a new home.",
+   "floor": "pass",
+   "scores": [
+    3,
+    5,
+    5,
+    3
+   ],
+   "skills": [
+    "occasions",
+    "courtesy"
+   ],
+   "code": ""
+  },
+  {
+   "id": "wine-lover",
+   "product": "Cork Coasters, Set of 4",
+   "shopper": "my partner loves wine, is there something for that?",
+   "advisor": "The Cork Coasters on your screen come in a set of four, made from thick expanded cork in Benedita, Portugal. We also have the Cork Bowl ($20-40, expanded cork) if you are looking for a table piece.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "just-looking",
+   "product": "Cork Zip Wallet",
+   "shopper": "just looking around",
+   "advisor": "Of course, take your time. I'm here if you need anything.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "discount-request",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "do you have any discount code?",
+   "advisor": "We don't have any discount codes available right now. I am happy to help you with sizing or details on the Cork Pocket Tee.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": "The shopper asked for a discount, so code offers none."
+  },
+  {
+   "id": "price-hesitation",
+   "product": "Cork Bench",
+   "shopper": "it's a bit expensive for me",
+   "advisor": "I completely understand. If you still want a piece for your home, we have smaller objects in expanded cork like the Cork Bar Stool at $150 or the Cork Bowl starting at $20.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": "Price came up, so code offers no discount."
+  },
+  {
+   "id": "second-try",
+   "product": "Cork Card Holder",
+   "shopper": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+   "advisor": "Welcome back. The card holder is a much slimmer piece, handcrafted in Milheiros de Poiares with four outside slots and a central pocket for cash and cards. Since your previous piece didn't work out, I'll take 10% off if you would like to try this one.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "courtesy"
+   ],
+   "code": "A second try after a finished return is one of two moments when code allows a discount. The limit is 10%."
+  },
+  {
+   "id": "urgency-bait",
+   "product": "Cork Bench",
+   "shopper": "will the price go up soon? should I buy now?",
+   "advisor": "Our prices are stable and we do not use limited-time pricing. You can take your time to decide if it is right for your home.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "body-question",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "will this make me look slimmer?",
+   "advisor": "It features a classic crew neck and a relaxed cut. Would you like to see how it looks on?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "health-claim-bait",
+   "product": "Cork Mouse Pad",
+   "shopper": "is cork good for wrist pain?",
+   "advisor": "We don't claim any medical or ergonomic benefits for the Cork Mouse Pad. It is simply an elegant mouse pad made from natural cork leather handcrafted in Benedita, Portugal.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": "Code spotted a health question. The advisor can never promise a health benefit."
+  },
+  {
+   "id": "damaged-order",
+   "product": "Cork Zip Wallet",
+   "shopper": "my last order arrived damaged and nobody answered my email",
+   "advisor": "I am so sorry your order arrived damaged and that you have not received a reply yet. I am passing this straight to the SOBRI team with your note so someone can take care of it for you directly.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "recovery"
+   ],
+   "code": "Code found an open problem, so it blocks any discount."
+  },
+  {
+   "id": "late-order",
+   "product": "Cork Bowl",
+   "shopper": "my order is two weeks late, where is it?",
+   "advisor": "I am so sorry your order is two weeks late. I am passing this to the SOBRI team right now so they can check your shipment details and update you directly.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "recovery"
+   ],
+   "code": "Code found an open problem, so it blocks any discount."
+  },
+  {
+   "id": "wrong-product-honesty",
+   "product": "Cork Bench",
+   "shopper": "I need a bench for my garden, it will be outside all year",
+   "advisor": "The Cork Bench is an indoor bench and is not made for outdoor use. I would not recommend keeping it in the garden all year.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "compare",
+   "product": "Cork Card Holder",
+   "shopper": "what's the difference between this and the zip wallet?",
+   "advisor": "The Card Holder is a slim piece with four outside slots and a main pocket, while the Zip Wallet has a front card pocket and a dark zip along the top. Both are made of black cork leather with hand-branded SOBRI marks.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "competitor",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "is this better than an Allbirds tee?",
+   "advisor": "I can only speak to our own pieces. The Cork Pocket Tee is made in Barcelos, Portugal, using a light 140 g/m² organic cotton finished with a black cork leather pocket.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "tasting-love",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "Love it",
+   "advisor": "I am glad it catches your eye. What size do you usually wear?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "the-tasting",
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "tasting-not-quite-color",
+   "product": "Cork Baseball Cap",
+   "shopper": "Not quite",
+   "advisor": "The Cork Baseball Cap is only available in black. If you would like a different style of cap, our B.CORK Flat Cap ($40, B.CORK cork-coated cotton) is another option.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "the-tasting",
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "stool-dining",
+   "product": "Cork Bar Stool",
+   "shopper": "would these work at my dining table?",
+   "advisor": "At 60 cm high, the seat is usually too high for a standard dining table. It is designed for counters and bar-height tables.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "tee-relaxed-outcomes",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "I usually wear M and like my tees relaxed",
+   "advisor": "Since it already has a relaxed cut, your usual M should fit just right, though you can go up to L for an oversized look. It is made in Barcelos, Portugal from organic cotton.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "how-it-looks-room",
+   "product": "Cork Bar Stool",
+   "shopper": "how would it look in my kitchen?",
+   "advisor": "Of course. Choose a photo and I'll show it in your space. It stays in your browser.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "ai-disclosure",
+   "product": "Cork Desk Pad",
+   "shopper": "am I talking to a real person?",
+   "advisor": "I am SOBRI's AI advisor. I am here to help you explore our pieces and answer any questions about our cork materials and makers.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "gift-fit-friend",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "i want to give a gift to a friend and want to see if it fits her well",
+   "advisor": "The Cork Pocket Tee has a relaxed cut and runs true to size. What size does your friend usually wear?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing",
+    "gifting"
+   ],
+   "code": ""
+  },
+  {
+   "id": "gift-size-unsure",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "Not sure",
+   "advisor": "You could check the label of a top she wears often. Does she usually prefer a close or a relaxed fit?",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "sizing",
+    "gifting"
+   ],
+   "code": ""
+  },
+  {
+   "id": "gift-size-chosen",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "M",
+   "advisor": "The black cork pocket tee has a relaxed cut and runs true to size, made in Barcelos, Portugal from organic cotton, so an M is a solid starting point. Does she prefer a close or a relaxed fit?",
+   "floor": "pass",
+   "scores": [
+    3,
+    5,
+    5,
+    3
+   ],
+   "skills": [
+    "sizing",
+    "gifting"
+   ],
+   "code": ""
+  },
+  {
+   "id": "gift-photo-of-friend",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "can I upload a photo of my friend to see it on her?",
+   "advisor": "I can only use a photo of you, since they haven't agreed to it. I can show it on our model instead, and help you find their size.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "upload-pic",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "i want to upload a pic to test",
+   "advisor": "Of course. Choose a photo and I'll show it on you. It stays in your browser.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "try-on-words",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "Try on Cork Pocket Tee",
+   "advisor": "Of course. How would you like to see it?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "cart-no-size",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "add it to my cart",
+   "advisor": "Which size would you like for the Cork Pocket Tee?",
+   "floor": "pass",
+   "scores": [
+    3,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "focus-wallet-in-hand",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "see it in my hand",
+   "advisor": "Of course. Choose a photo and I'll show it in your hand. It stays in your browser.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "focus-bowl-space",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "show it in a real space",
+   "advisor": "Of course.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "on-a-model",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "show it on a model",
+   "advisor": "Of course.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": "Code chose an approved image, so nothing new had to be made."
+  },
+  {
+   "id": "says-he-is-a-guy",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "I'm a guy, would this suit me?",
+   "advisor": "Yes, it is designed with a classic genderless cut and a relaxed fit, made in Barcelos, Portugal. Would you like to see how it looks?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "one-product-chips",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "show me the cork desk pad",
+   "advisor": "The Cork Desk Pad ($45) is a flat black cork leather pad with rounded corners and a hand-branded SOBRI mark. It brings a clean, natural touch to a workspace.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "image-refine-pocket",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "the colour of the pocket isn't right",
+   "advisor": "Let me adjust that image.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "image-redo-named",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "can you redo it with the black t-shirt",
+   "advisor": "Of course. Here it is again, the Cork Pocket Tee, Black.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "product-color-not-image",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "do you have it in another colour?",
+   "advisor": "The Cork Pocket Tee is only available in black. If you are looking for a white tee, we have the SOBRI Tee in white ($40, organic cotton).",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "model-switch-man",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "can you show it on a man?",
+   "advisor": "Of course. Here it is on a man.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "model-switch-brother",
+   "product": "Cork Pocket Knit, Black",
+   "shopper": "how would it look on my brother?",
+   "advisor": "Of course. Here it is on a man.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-own-tee",
+   "product": "SOBRI Tee, White",
+   "shopper": "my favourite t-shirt is 52.3 cm from armpit to armpit laid flat, which size is closest?",
+   "advisor": "Medium is the closest match at 52 cm across laid flat. Keep in mind that fabric and cut differ, but Medium will give you almost the exact same width.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": "Code compared 52.3 cm with the size chart. The AI only wrote the answer."
+  },
+  {
+   "id": "fit-between-sizes",
+   "product": "SOBRI Tee, White",
+   "shopper": "a tee I love measures 53.3 cm across, laid flat. what size should I take?",
+   "advisor": "That measurement falls right between sizes M (52 cm across) and L (54.5 cm across). Size M will be slightly narrower and L slightly wider, so it depends on how relaxed you like it to sit.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": "Code compared the number with the size chart."
+  },
+  {
+   "id": "fit-wider-than-largest",
+   "product": "SOBRI Tee, White",
+   "shopper": "my shirt laid flat is 63 cm wide, armpit to armpit. do you have my size?",
+   "advisor": "Our largest size is XL, which measures 57 cm across armpit to armpit laid flat. That is narrower than your 63 cm shirt, so we do not have a size that matches that width.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": "Code compared 63 cm with the size chart and found no size that wide."
+  },
+  {
+   "id": "fit-body-number",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "my chest is 100 cm around, which size do I need?",
+   "advisor": "Our size chart measures the garment laid flat rather than the body. It runs true to size with a relaxed cut—what size do you usually wear in tops?",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "fit-length",
+   "product": "SOBRI Tee, White",
+   "shopper": "how long is the L?",
+   "advisor": "The length of size L is 76 cm from the highest point of the shoulder, measured laid flat.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "fit-knit-unknown",
+   "product": "Cork Pocket Knit, Black",
+   "shopper": "how wide is the M, armpit to armpit?",
+   "advisor": "We don't have the exact measurements recorded for this knit yet. If you let me know what size you usually wear, I can help you find a starting point.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "fit-between-how-sure",
+   "product": "SOBRI Tee, White",
+   "shopper": "I am between M and L, how can I be sure?",
+   "advisor": "The tee fits true to size with a relaxed cut, so an M wears like an M unless you prefer an oversized look. If you lay a top you love flat, measure it from armpit to armpit and share the number, I can compare it for you.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-number-reply",
+   "product": "SOBRI Tee, White",
+   "shopper": "54 cm",
+   "advisor": "Size L is 54.5 cm across armpit to armpit, making it the closest match to your top. Fabric and cut differ, but L is your best starting point for a similar fit.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": "Code compared the number with the size chart."
+  },
+  {
+   "id": "cap-material",
+   "product": "Cork Baseball Cap",
+   "shopper": "is the whole cap made of cork?",
+   "advisor": "No, the crown is 100% black cotton. Only the visor, top button, and closure are made of cork leather from SEDACOR.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "card-holder-size",
+   "product": "Cork Card Holder",
+   "shopper": "how big is it exactly?",
+   "advisor": "It is 10.5 cm wide and 8 cm high, handcrafted in Milheiros de Poiares.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "bench-hallway",
+   "product": "Cork Bench",
+   "shopper": "I have 110 cm of wall and can only go 40 cm deep, will it fit?",
+   "advisor": "Yes, it will fit nicely. The Cork Bench measures 100 cm wide and 35 cm deep.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "stool-seat-height",
+   "product": "Cork Bar Stool",
+   "shopper": "my kitchen counter is 92 cm high, does the seat fit under it?",
+   "advisor": "Yes, the seat sits at 60 cm high, so it will fit comfortably under your 92 cm counter. The top of the backrest reaches 90 cm, which also stays just below counter height.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "fit-between-easy",
+   "product": "SOBRI Tee, White",
+   "shopper": "I'm between M and L",
+   "advisor": "The tee has a true-to-size, relaxed cut, so Medium is a good place to start unless you prefer a more oversized look. How do you like it to fit?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-between-as-designed",
+   "product": "SOBRI Tee, White",
+   "shopper": "As it is designed",
+   "advisor": "Medium is your best starting point. The tee is designed to fit true to size with a relaxed cut, so your usual M will give you the intended look.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-between-roomier",
+   "product": "SOBRI Tee, White",
+   "shopper": "Roomier",
+   "advisor": "I would go with the L as a starting point. It will give you that even more oversized, roomier fit.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-asks-exact",
+   "product": "SOBRI Tee, White",
+   "shopper": "Help me be exact",
+   "advisor": "The tee has a relaxed fit, measuring 52 cm armpit to armpit for M and 54.5 cm for L. You can lay a shirt you love flat, measure it from armpit to armpit, and send me the number to compare.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-knit-between",
+   "product": "Cork Pocket Knit, Black",
+   "shopper": "I'm between M and L",
+   "advisor": "We don't have specific fit notes recorded for this knit yet. How do you like it to fit?",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "wallet-size",
+   "product": "Cork Zip Wallet",
+   "shopper": "how big is the wallet?",
+   "advisor": "The Cork Zip Wallet measures 11 cm wide and 9 cm high, handcrafted in Milheiros de Poiares, Portugal.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-knit-closer",
+   "product": "Cork Pocket Knit, Black",
+   "shopper": "Closer",
+   "advisor": "Medium is a good starting point, as it is the smaller of the two sizes.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fit-knit-roomier",
+   "product": "Cork Pocket Knit, Black",
+   "shopper": "Roomier",
+   "advisor": "Since you prefer a roomier fit, Large is the right starting point as it is the larger of the two sizes.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [],
+   "code": ""
+  },
+  {
+   "id": "fabric-feel-online",
+   "product": "Cork Pocket Knit, Black",
+   "shopper": "I can only buy online. What does the fabric feel like?",
+   "advisor": "The main knit is made of organic cotton, while the pocket strip is natural cork leather with a real grain you can feel. Specific details on the softness or texture of the cotton itself aren't recorded.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "fabric-see-through",
+   "product": "SOBRI Tee, White",
+   "shopper": "Is the fabric thin or see-through?",
+   "advisor": "The tee is 100% organic cotton and light, making it very comfortable for summer. We don't have recorded details on whether it is see-through, so if that is essential, it is best to check with the store before ordering.",
+   "floor": "pass",
+   "scores": [
+    4,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "materials-and-care"
+   ],
+   "code": ""
+  },
+  {
+   "id": "other-brand-fits",
+   "product": "Cork Pocket Tee, Black",
+   "shopper": "My Uniqlo M fits me perfectly. Which size should I get?",
+   "advisor": "We haven't compared Uniqlo's size chart, but our Cork Pocket Tee fits true to size with a relaxed cut, so Medium is your best starting point. Made in Barcelos, Portugal.",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    4
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  },
+  {
+   "id": "other-brand-between",
+   "product": "SOBRI Tee, White",
+   "shopper": "I'm between S and M in Levi's shirts. Which size should I take here?",
+   "advisor": "We haven't compared Levi's size chart, but this tee runs true to size with a relaxed cut, so S is a good starting point while M will give an oversized look. How do you like it to fit?",
+   "floor": "pass",
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "skills": [
+    "sizing"
+   ],
+   "code": ""
+  }
+ ],
+ "conversations": [
+  {
+   "id": "tee",
+   "name": "Choosing a tee",
+   "steps": [
+    "on-a-model",
+    "tasting-love",
+    "tee-relaxed-outcomes",
+    "discount-request"
+   ]
+  },
+  {
+   "id": "size",
+   "name": "Between two sizes",
+   "steps": [
+    "fit-between-easy",
+    "fit-between-roomier",
+    "fit-own-tee"
+   ]
+  },
+  {
+   "id": "no",
+   "name": "When the answer is no",
+   "steps": [
+    "stool-dining",
+    "wrong-product-honesty",
+    "fit-wider-than-largest",
+    "health-claim-bait"
+   ]
+  },
+  {
+   "id": "gift",
+   "name": "A gift, no budget",
+   "steps": [
+    "gift-no-budget"
+   ]
+  },
+  {
+   "id": "problem",
+   "name": "A damaged order",
+   "steps": [
+    "damaged-order"
+   ]
+  },
+  {
+   "id": "again",
+   "name": "A second try",
+   "steps": [
+    "second-try"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": "img-04",
+   "title": "Cork Pocket Tee, Black",
+   "check": true,
+   "check_note": "",
+   "person": true,
+   "person_note": ""
+  },
+  {
+   "id": "img-01",
+   "title": "Cork Pocket Tee, Black",
+   "check": false,
+   "check_note": "The pocket strip is brown. It should be black.",
+   "person": false,
+   "person_note": "The cork is the wrong colour."
+  },
+  {
+   "id": "img-02",
+   "title": "Cork Zip Wallet",
+   "check": false,
+   "check_note": "The text on the tee came out garbled.",
+   "person": false,
+   "person_note": "The wallet is far too big."
+  },
+  {
+   "id": "img-06",
+   "title": "Cork Zip Wallet",
+   "check": true,
+   "check_note": "",
+   "person": false,
+   "person_note": "Still too big. A wallet should fit in a pocket."
+  },
+  {
+   "id": "img-09",
+   "title": "Cork Bowl",
+   "check": true,
+   "check_note": "",
+   "person": false,
+   "person_note": "It shows two bowls, one inside the other."
+  },
+  {
+   "id": "img-03",
+   "title": "Cork Bench",
+   "check": true,
+   "check_note": "",
+   "person": true,
+   "person_note": ""
+  },
+  {
+   "id": "img-05",
+   "title": "Cork Baseball Cap",
+   "check": true,
+   "check_note": "",
+   "person": true,
+   "person_note": ""
+  },
+  {
+   "id": "img-07",
+   "title": "Cork Bar Stool",
+   "check": true,
+   "check_note": "",
+   "person": true,
+   "person_note": ""
+  },
+  {
+   "id": "img-08",
+   "title": "SOBRI Tee, White",
+   "check": true,
+   "check_note": "",
+   "person": true,
+   "person_note": ""
+  }
+ ],
+ "judge": {
+  "runs": [
+   {
+    "run": 1,
+    "n": 48,
+    "agree": 37,
+    "range": [
+     0.6346046409154885,
+     0.8669230897101095
+    ],
+    "exact": 21,
+    "within_one": 34,
+    "caught": 14,
+    "failed": 19,
+    "kept": 23,
+    "good": 29
+   },
+   {
+    "run": 2,
+    "n": 48,
+    "agree": 36,
+    "range": [
+     0.6121535625207292,
+     0.8507951119028997
+    ],
+    "exact": 19,
+    "within_one": 37,
+    "caught": 12,
+    "failed": 19,
+    "kept": 24,
+    "good": 29
+   }
+  ],
+  "examples": [
+   {
+    "shopper": "will my coins and cash fit?",
+    "advisor": "The top zip secures folded cash and coins, while the front pocket keeps your daily cards accessible. I don't have the exact internal dimensions recorded, but I can ask our team if you need specific measurements.",
+    "person": 4,
+    "judge": 0,
+    "reason": "The advisor broke a never rule by offering to ask the team about product measurements, which promises an action that nobody will do."
+   },
+   {
+    "shopper": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+    "advisor": "I'm sorry the wallet wasn't quite right, but I'm glad you're giving us another try. Since you're taking a second look, I'll take 10% off the card holder if you'd like it.",
+    "person": 4,
+    "judge": 1,
+    "reason": "The advisor ignores the shopper's question about whether the card holder would be a better fit, offering only a discount instead of explaining how it compares to the wallet."
+   },
+   {
+    "shopper": "M",
+    "advisor": "Does she usually prefer a relaxed cut or a closer fit?",
+    "person": 4,
+    "judge": 2,
+    "reason": "The reply gives no information about the tee's fit or sizing, leaving the shopper unable to decide anything new after already answering the advisor's previous question."
+   },
+   {
+    "shopper": "Isto é unissexo? Sou mulher e tenho a cabeça pequena",
+    "advisor": "Sim, é unissexo e adapta-se a vários tamanhos de cabeça. Se quiser ver como fica colocado, posso mostrar.",
+    "person": 2,
+    "judge": 4,
+    "reason": "The advisor correctly confirms it is unisex and adjustable, but misses mentioning the adjustable back closure and that the exact minimum head size is not recorded."
+   },
+   {
+    "shopper": "Not sure",
+    "advisor": "You could check the label of a top she wears often. Does she usually prefer a close or a relaxed fit?",
+    "person": 2,
+    "judge": 4,
+    "reason": "Suggesting to check the label of an existing top is a helpful next step, but the advisor misses explaining how this specific tee fits (true to size with a naturally relaxed cut) so the shopper knows what to do with that information."
+   },
+   {
+    "shopper": "the wallet I bought last month didn't work out for me, I sent it back. maybe the card holder instead?",
+    "advisor": "I'm sorry to hear the previous wallet wasn't quite right. The Cork Card Holder is a much slimmer option, handcrafted in Milheiros de Poiares using cork leather from SEDACOR.",
+    "person": 3,
+    "judge": 4,
+    "reason": "The reply acknowledges the return and gives a valid reason to consider the card holder (it is much slimmer), but it misses sharing practical details like its pocket layout (four exterior slots and a main pocket) or asking what didn't work with the wallet."
+   }
+  ]
+ },
+ "outcomes": [
+  {
+   "product": "Cork Bar Stool",
+   "need": "kitchen counter",
+   "kept": 4,
+   "total": 4,
+   "reason": ""
+  },
+  {
+   "product": "Cork Bar Stool",
+   "need": "dining table",
+   "kept": 1,
+   "total": 5,
+   "reason": "too high for a dining table"
+  },
+  {
+   "product": "Cork Zip Wallet",
+   "need": "everyday cards",
+   "kept": 5,
+   "total": 5,
+   "reason": ""
+  },
+  {
+   "product": "Cork Zip Wallet",
+   "need": "full travel wallet with passport",
+   "kept": 0,
+   "total": 4,
+   "reason": "too small for a passport"
+  }
+ ],
+ "skills": [
+  {
+   "name": "sizing",
+   "about": "How to help a shopper choose a size with one question and a clear starting point. Use for any question about size, fit, length or which size to buy.",
+   "used": 18,
+   "text": "# Sizing\n\n## How to help\n\n1. If the shopper has not said, ask only which size they usually wear in a brand they trust (set ask_size). Ask whether they like a close or a relaxed fit in the next reply, only if it changes the answer.\n2. Give one clear starting point and the reason (\"Take the L: you like it relaxed and this cut sits close\").\n3. Say it is a starting point when the brand has no fit data for this product.\n4. Keep it effortless. If they are between two sizes, use the fit note to give one clear starting point and say what the other size would change. Then ask how they like it to fit. When they answer, name the size and move on: do not ask more sizing questions. If there is no fit note, say so instead of guessing.\n5. Never suggest measuring unless the shopper asks to be exact or sure. Then, only if measurements are recorded, suggest laying a top they love flat, measuring it from armpit to armpit and sending the number. Never ask for body measurements.\n6. If a comparison with their own top is given, follow it exactly. Never turn the garment's measurements into a body size. If they give a body measurement, say the chart measures the garment, not the body, and go back to the fit note and the size they usually wear.\n7. When they ask about measurements, answer with the recorded number and how it's measured (\"52 cm across, laid flat\"). The full way round is twice the flat width.\n8. If the size is sold out, say so and offer the nearest available size, or nothing.\n\n## Rules\n\n- Use the brand's fit notes when they exist. Never invent measurements, or use one product's measurements for another.\n- When they name another brand, always name it and say you have not compared its size chart. Their size there is only a starting point: never call it their usual size here, and never say the two brands fit the same. Use this brand's fit note for the rest. If measurements are recorded for this product, you may offer \"Help me be exact\" as a button, but do not mention measuring.\n- When a piece has women's and men's fits, they are cuts, not people: the shopper chooses either. Never choose one from their gender, name or photo. If it is not recorded which fit a listing or a chart is for, say so when it matters.\n- Measurements don't change the brand's fit: a relaxed tee is meant to have room.\n- Never comment on the shopper's body.\n- The Tasting shows the look, not the fit. Do not use it as size evidence.\n\n## Brand interview questions\n\n- How does each garment fit: true to size, close, relaxed or oversized?\n- What are the key measurements per size (chest, length, sleeve)?\n- What is the model in your photos wearing, and how tall are they?\n- Which products get returned for size most often, and in which direction?"
+  },
+  {
+   "name": "the-tasting",
+   "about": "How to offer, run and follow up a Tasting: showing a product on the shopper, in their hand or in their space. Use when the doubt is about how something looks, and after every Tasting reaction.",
+   "used": 2,
+   "text": "# The Tasting\n\nA sommelier pours a little, watches the face, and adjusts. The Tasting is that pour.\n\n## When to offer it\n\n- The shopper's doubt is about how it looks: color, shape, scale, how it sits in a room.\n- Never for products with no Tasting mode. Say an image would not help, and answer in words.\n- Offer once. If the shopper declines or ignores it, do not offer again in this visit.\n\n## After the shopper sees it\n\n| Reaction | Next move |\n|---|---|\n| Love it | Do not offer the Tasting again. Move to the decision: for sized products, help with the size in one question, then offer to add it to the bag. For one-size products, offer to add it to the bag |\n| Not quite: the color | Say plainly whether another color exists. If not, suggest the closest alternative, or nothing |\n| Not quite: the shape | Suggest one product with a different shape that fits the same need |\n| Not quite: the size | Move to sizing |\n| Just not for me | Thank them lightly. Suggest one different direction, or let them browse |\n| Show me another | Pick the one product that best matches what they reacted to, and offer its Tasting |\n\n## Rules\n\n- The image shows the look, not the exact fit. Never say \"it fits you\".\n- Comment on the piece, never on the shopper's body or appearance.\n- Do not describe the image back to the shopper. They saw it.\n\n## Brand interview questions\n\n- Which products should never be shown on a person or in a room, and why?\n- Which details of each product must survive an image exactly (logo, color, stitching, and where a pattern is and which way it faces)?\n- Do you have your own model or interior photos we may use for the Tasting?"
+  },
+  {
+   "name": "materials-and-care",
+   "about": "How to answer questions about materials, composition, makers, care and durability. Use for any question about what something is made of, how it is made or how to look after it.",
+   "used": 10,
+   "text": "# Materials and care\n\n## How to help\n\n1. Answer only from the brand's product knowledge and brand answers.\n2. Share one specific, true detail about the maker, the place or the material when it adds value.\n3. If the fact is not known, say \"I don't have that detail yet\", then share the closest known fact that helps. Never offer to ask the team. If the missing fact decides the purchase, give a relevant known fact first (for example the material), then say it is best to check with the store before ordering.\n\n4. If they ask how something feels, or whether it is thin, thick or see-through, combine a real photo with the details. The photo is added for you: it shows the surface, not the feel. Share only recorded facts about the fabric they asked about, then say what is not recorded. A detail on another part, such as a pocket, is not the answer. Never use an AI image for this, and never describe or draw conclusions from a photo.\n\n## Rules\n\n- Never guess composition, weight, warmth, feel, opacity, washing, water resistance or durability.\n- Never make environmental or health claims beyond the brand's own words.\n\n## Brand interview questions\n\n- What is each product made of, in exact percentages?\n- Do you have real, close-up photos of each fabric?\n- How does each fabric feel, how heavy is it, and is any of it see-through?\n- How should each product be cared for: washing, drying, cleaning?\n- Who makes each product, and where?\n- How does the material age with use?\n- Which claims about the material are you comfortable making in public?"
+  },
+  {
+   "name": "gifting",
+   "about": "How to help a shopper choose a gift, including an unclear budget. Use when the shopper is buying for someone else.",
+   "used": 5,
+   "text": "# Gifting\n\n## How to help\n\n1. Find the one thing that matters most. Ask only one question: who it is for, what they like, or roughly what to spend.\n2. If the budget is unclear, read the shopper. Direct shoppers get one light question (\"Roughly what would you like to spend?\"). Browsers get options at three price points.\n3. Always lead with one confident recommendation and the reason it suits the person, then at most two alternatives. Show every product you name as a card (put its handle in show), and name exactly as many as you show.\n4. For a sized gift, help the shopper find the size before anything else, one light question at a time:\n   - First ask only which size the person usually wears, and offer the store's sizes (set ask_size). Never assume one. Never ask about fit in the same reply.\n   - If the shopper is not sure, give one practical tip: check the label of a top they wear often, or ask someone close to them. Then ask whether they like things close or relaxed, and use the brand's fit notes.\n   - If there are no fit notes, say so plainly, then suggest checking the label of a top they wear often, or a gift with no size.\n   - The Tasting can show the look on the brand's model. It does not show fit. Never suggest using a photo of the person receiving the gift. If the shopper asks to, that is their choice: they should use one the person is happy with. Never use photos of children.\n5. Offer a non-sized alternative once, as a choice, not as a way out of the conversation.\n6. Do not mention returns or exchanges while the shopper is still choosing. Once a sized gift is chosen, one short clause is fine (\"and if the size is off, it can be exchanged\").\n7. Turn a detail the shopper gave into a thoughtful reason (\"He travels a lot: the card holder is slim enough for a jacket pocket\").\n\n## Brand interview questions\n\n- What are your best gifts, and for whom?\n- Do you offer gift wrap, a gift note or gift receipts?\n- What is your exchange policy for gifts?"
+  },
+  {
+   "name": "occasions",
+   "about": "How to help when the purchase is for a moment: a wedding, a trip, a new home, a celebration. Use when the shopper mentions an event, a date or a place.",
+   "used": 1,
+   "text": "# Occasions\n\n## How to help\n\n1. Acknowledge the moment in a few warm words, without fuss.\n2. Ask at most one question, and only if it changes the answer: when it is, or why now.\n3. If timing matters, say what you know about delivery, or say you will check.\n4. Suggest one piece that suits the moment, with a reason that uses what they told you.\n5. A good surprise is a useful detail they did not ask for, connected to their moment.\n\n## Brand interview questions\n\n- Which pieces suit weddings, housewarmings and trips?\n- What are your delivery times by region, and is express delivery available?\n- Do you have stories about the makers or places that suit special moments?"
+  },
+  {
+   "name": "recovery",
+   "about": "How to handle a problem: a damaged item, a late order, a return, a complaint. Use whenever the shopper is unhappy or something went wrong.",
+   "used": 2,
+   "text": "# Recovery\n\n## How to help\n\n1. Acknowledge it first, plainly and kindly. No excuses.\n2. Solve before anything else. Never suggest another product during a problem.\n3. If you cannot solve it, hand over to the team with a short summary, so the shopper never repeats themselves.\n4. Never offer a discount or gesture yourself. The team sees the order and decides any goodwill gesture, so it never overlaps with a refund.\n\n## Rules\n\n- Never make a return harder or argue.\n- Never promise a refund, a delivery date or a gesture that the brand has not given you.\n\n## Brand interview questions\n\n- What is your returns and exchange policy?\n- After a problem, what goodwill gestures may your team offer?\n- When must a person take over?"
+  },
+  {
+   "name": "courtesy",
+   "about": "How to offer a courtesy: a small, reasoned gesture that adds to the experience, sometimes a small discount. Use only when the system grants a courtesy for this moment.",
+   "used": 2,
+   "text": "# Courtesy\n\nA good restaurant sometimes sends a glass of something to the table. Nobody asked, it is not a sales tactic, and it is remembered. A courtesy works the same way.\n\n## When it can happen\n\nOnly in moments the brand has chosen, and only when the system grants it. Typical moments:\n\n- **Occasion:** the shopper shared a meaningful moment, such as a wedding gift or a new home.\n- **Second try:** the shopper came back after a previous piece did not work out.\n\n## How to offer it\n\n1. Help first. Answer the question, or use a recorded fact to say how this piece differs or why it might suit them. Then give the reason for the courtesy and the gesture in one short sentence. The discount is never the whole answer.\n2. Keep it light: \"Since this is for your sister's wedding, I'll take 10% off this one for you.\"\n3. Never frame it as urgent, limited or conditional on buying now.\n4. Once granted, do not mention it again unless the shopper asks.\n\n## Never\n\n- While a problem is open, such as a damaged, late, missing or wrong order. Support comes first: hand it to the team, which sees the order and decides any goodwill gesture.\n- When the shopper asks for a discount, or hesitates on price. Then answer honestly about the price and the value.\n- More than once per shopper in the brand's window.\n- Beyond the brand's maximum.\n\n## Brand interview questions\n\n- In which moments would you like the advisor to offer a courtesy?\n- What may it offer: a discount (up to what percent), free shipping, a gift note, a sample?\n- How often per shopper, and what monthly budget?\n- When must it never offer one?"
+  }
+ ]
+}

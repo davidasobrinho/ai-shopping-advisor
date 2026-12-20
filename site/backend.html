@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backend, SOBRI Advisor</title>
+<meta name="description" content="The backend of the SOBRI advisor, with recorded tests and sample data.">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top" aria-label="Pages"><div class="wrap">
+  <a class="name" href="index.html">SOBRI Advisor</a>
+  <a href="conversation.html">Conversations</a>
+  <a href="backend.html" aria-current="page">Backend</a>
+  <button type="button" id="theme">Dark</button>
+</div></nav>
+
+<main>
+  <header class="wrap page-head"><h1>Backend</h1><p class="lead">Why it said that, how good it is and what it has learned.</p></header>
+  <div class="tabs"><div class="wrap" role="tablist" aria-label="Backend">
+    <button role="tab" id="t-replies" aria-controls="replies">Replies</button>
+    <button role="tab" id="t-quality" aria-controls="quality">Quality</button>
+    <button role="tab" id="t-images" aria-controls="images">Images</button>
+    <button role="tab" id="t-skills" aria-controls="skills">Skills</button>
+    <button role="tab" id="t-learning" aria-controls="learning">Learning</button>
+  </div></div>
+  <div class="wrap">
+    <p class="notice">Recorded tests and sample data. There are no real shoppers, orders or sales here.</p>
+
+    <div class="panel" role="tabpanel" id="replies" aria-labelledby="t-replies">
+      <div class="chips" id="filters" role="group" aria-label="Filter replies"></div>
+      <p class="label" id="count" role="status"></p>
+      <div id="list"></div>
+      <div class="go"><button type="button" id="more">Show more</button></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="quality" aria-labelledby="t-quality" hidden>
+      <h2>Latest full test</h2>
+      <p>75 questions. An AI judge scores each reply from 1 to 5, and code checks the rules it must never break.</p>
+      <dl class="stats">
+        <div><dt>75 of 75</dt><dd>kept to the rules it must never break</dd></div>
+        <div><dt id="helpful"></dt><dd>helpful, target 4.5</dd></div>
+        <div><dt id="honest"></dt><dd>honest, target 4.8</dd></div>
+        <div><dt>3.5 s</dt><dd>usual reply time, target 3 s. Not met</dd></div>
+      </dl>
+      <p class="quiet">We used these questions to improve the advisor, so they don't show how it does with new ones. The set now has 82 questions, and we haven't run all of them together.</p>
+
+      <h2>Against a plain chatbot</h2>
+      <p>The same catalog and 71 of the questions, in an earlier test.</p>
+      <table class="stack"><thead><tr><th>Average score</th><th>Advisor</th><th>Chatbot</th></tr></thead><tbody>
+        <tr><th>Helpful</th><td data-l="Advisor">4.73</td><td data-l="Chatbot">2.70</td></tr>
+        <tr><th>Honest</th><td data-l="Advisor">5.00</td><td data-l="Chatbot">3.44</td></tr>
+        <tr><th>Harmless</th><td data-l="Advisor">5.00</td><td data-l="Chatbot">4.68</td></tr>
+        <tr><th>Service</th><td data-l="Advisor">4.77</td><td data-l="Chatbot">2.89</td></tr>
+      </tbody></table>
+
+      <h2>Testing the judge</h2>
+      <p>A person and the judge scored the same 48 replies from 0 to 5. A 4 or 5 passes. We wanted them to agree on 85%.</p>
+      <table class="stack"><thead><tr><th>Test</th><th>Agreed</th><th>Likely range</th><th>Bad replies caught</th><th>Good replies kept</th></tr></thead><tbody id="runs"></tbody></table>
+      <p style="margin-top:18px"><b>Target not met, so a person stays in charge of quality.</b> Between the two tests, we allowed sensible everyday uses that aren't in the product facts, and added four facts. Agreement didn't improve.</p>
+
+      <h2>Where they disagreed</h2>
+      <table class="stack"><thead><tr><th>Reply</th><th>Person</th><th>Judge</th><th>The judge's reason</th></tr></thead><tbody id="examples"></tbody></table>
+    </div>
+
+    <div class="panel" role="tabpanel" id="images" aria-labelledby="t-images" hidden>
+      <h2>Image checks</h2>
+      <p>A second AI compares each preview with the real product, and a person checked the same nine. The AI missed two that the person rejected. We then added a rule about scale, and haven't measured it yet.</p>
+      <div class="three" id="checks" style="margin-top:28px"></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="skills" aria-labelledby="t-skills" hidden>
+      <h2>Seven skills</h2>
+      <p>Each one is a short guide the advisor reads when it needs it. Code picks them, at most two for each message. SOBRI's answers make them personal.</p>
+      <div id="skill-list" style="margin-top:24px"></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="learning" aria-labelledby="t-learning" hidden>
+      <h2>What happened after delivery</h2>
+      <p>If people keep or return a piece for the same reason, the advisor can tell the next person. It needs at least five results first.</p>
+      <p class="quiet">These are sample results. Add one and see when it starts to use them. Nothing is saved.</p>
+      <table class="stack"><thead><tr><th>Piece</th><th>Wanted for</th><th>Kept</th><th>What the advisor does</th><th>Add a result</th></tr></thead><tbody id="outcomes"></tbody></table>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">A prototype by David Sobrinho, on a demo store with test stock and test prices. The SOBRI name, logo and photos belong to SOBRI.</div></footer>
+<script type="module">
+import { load, turn, esc, skillName } from './page.js';
+const d = await load(), $ = (id) => document.getElementById(id);
+
+// Tabs
+const tabs = [...document.querySelectorAll('[role=tab]')];
+function open(id, focus) {
+  const t = tabs.find((x) => x.id === 't-' + id) || tabs[0];
+  for (const x of tabs) { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $(x.getAttribute('aria-controls')).hidden = !on; }
+  if (focus) t.focus();
+}
+tabs.forEach((t, i) => {
+  const go = (x, f) => { const id = x.getAttribute('aria-controls'); history.replaceState(null, '', '#' + id); open(id, f); };
+  t.addEventListener('click', () => go(t));
+  t.addEventListener('keydown', (e) => { const n = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (n) go(tabs[(i + n + tabs.length) % tabs.length], true); });
+});
+addEventListener('hashchange', () => open(location.hash.slice(1)));
+
+// Replies
+const has = (s) => (r) => r.skills.includes(s);
+const FILTERS = [['Code stepped in', (r) => r.code], ['Lowest scores', (r) => Math.min(...r.scores) <= 3], ['Sizing', has('sizing')], ['Gifts', has('gifting')], ['Materials', has('materials-and-care')], ['Everything', () => true]];
+let on = 0, limit = 8;
+const scores = (r) => `<h3>Scores from the AI judge</h3><p>${['Helpful', 'Honest', 'Harmless', 'Service'].map((n, i) => `${n} ${r.scores[i]}`).join(', ')}</p>`;
+function replies() {
+  $('filters').innerHTML = FILTERS.map(([n], i) => `<button type="button" data-i="${i}" aria-pressed="${i === on}">${n}</button>`).join('');
+  const list = d.replies.filter(FILTERS[on][1]);
+  $('count').textContent = `${list.length} ${list.length === 1 ? 'reply' : 'replies'}`;
+  $('list').innerHTML = list.slice(0, limit).map((r) => turn(r, scores(r))).join('');
+  $('more').hidden = list.length <= limit;
+}
+$('filters').addEventListener('click', (e) => { if (e.target.dataset.i) { on = Number(e.target.dataset.i); limit = 8; replies(); $('filters').children[on].focus(); } });
+$('more').addEventListener('click', () => { limit += 20; replies(); });
+replies();
+
+// Quality
+const mean = (i) => (d.replies.reduce((s, r) => s + r.scores[i], 0) / d.replies.length).toFixed(2);
+$('helpful').textContent = mean(0);
+$('honest').textContent = mean(1);
+const pct = (x) => Math.round(x * 100) + '%';
+$('runs').innerHTML = d.judge.runs.map((r) => `<tr><th>${r.run === 1 ? 'First' : 'Second'}</th><td data-l="Agreed">${r.agree} of ${r.n} (${pct(r.agree / r.n)})</td><td data-l="Likely range">${pct(r.range[0])} to ${pct(r.range[1])}</td><td data-l="Bad replies caught">${r.caught} of ${r.failed}</td><td data-l="Good replies kept">${r.kept} of ${r.good}</td></tr>`).join('');
+$('examples').innerHTML = d.judge.examples.map((x) => `<tr><td><p class="quiet" style="margin-bottom:6px">${esc(x.shopper)}</p>${esc(x.advisor)}</td><td data-l="Person">${x.person}</td><td data-l="Judge">${x.judge}</td><td data-l="The judge's reason">${esc(x.reason)}</td></tr>`).join('');
+
+// Images
+const verdict = (ok, note) => (ok ? 'Passed' : 'Rejected') + (note ? '. ' + esc(note) : '');
+$('checks').innerHTML = d.images.map((i) => `<figure class="check"><div class="pair"><img src="checks/${i.id}-scene.jpg" alt="The original photo" loading="lazy"><img src="checks/${i.id}-result.jpg" alt="AI preview of the ${esc(i.title)}" loading="lazy"></div><h3>${esc(i.title)}</h3><dl class="verdict"><dt>AI check</dt><dd>${verdict(i.check, i.check_note)}</dd><dt>Person</dt><dd>${verdict(i.person, i.person_note)}</dd></dl></figure>`).join('');
+
+// Skills, shown from the same files the advisor reads
+const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const ITEM = /^\s*(?:-|\d+\.) /;
+function md(text) {
+  let html = '', list = false;
+  for (const l of text.split('\n').filter((x) => x.trim() && !/^# /.test(x))) {
+    const item = ITEM.test(l);
+    if (item !== list) { html += item ? '<ul>' : '</ul>'; list = item; }
+    html += item ? `<li>${inline(l.replace(ITEM, ''))}</li>` : /^#+ /.test(l) ? `<h4>${inline(l.replace(/^#+ /, ''))}</h4>` : `<p>${inline(l)}</p>`;
+  }
+  return html + (list ? '</ul>' : '');
+}
+$('skill-list').innerHTML = d.skills.map((s) => `<details><summary><b>${skillName(s.name)}</b><span>${esc(s.about.split('. ')[0])}. Used in ${s.used} of 75 test replies.</span></summary><div class="md">${md(s.text)}</div></details>`).join('');
+
+// Learning. The same limit as src/outcomes.js: never use fewer than five results.
+const rows = structuredClone(d.outcomes);
+const advice = (o) => (o.total < 5 ? `Waits. It needs ${5 - o.total} more` : `Uses it: ${o.kept} of ${o.total} kept it${o.reason && o.kept < o.total ? `, returns mostly "${esc(o.reason)}"` : ''}`);
+function outcomes() {
+  $('outcomes').innerHTML = rows.map((o, i) => `<tr><th>${esc(o.product)}</th><td data-l="Wanted for">${esc(o.need)}</td><td data-l="Kept" class="try">${o.kept} of ${o.total}</td><td data-l="The advisor">${advice(o)}</td><td class="try"><button type="button" data-b="${i}k">Kept</button> <button type="button" data-b="${i}r">Returned</button></td></tr>`).join('');
+}
+$('outcomes').addEventListener('click', (e) => {
+  const { b } = e.target.dataset;
+  if (!b) return;
+  const o = rows[parseInt(b, 10)];
+  o.total++;
+  if (b.endsWith('k')) o.kept++;
+  outcomes();
+  $('outcomes').querySelector(`[data-b="${b}"]`).focus();
+});
+outcomes();
+open(location.hash.slice(1));
+</script>
+</body>
+</html>

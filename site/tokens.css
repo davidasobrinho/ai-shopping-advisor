@@ -1,0 +1,51 @@
+/* SOBRI design system, v0.3
+   Follows the phone's setting. Set data-theme="light" or "dark" on <html> to choose. */
+
+:root {
+  color-scheme: light;
+
+  --bg: #FFFFFF;
+  --surface: #F6F4F2;
+  --text: #363737;
+  --text-quiet: #6E6A65;
+  --accent: #431407;        /* deep cork brown */
+  --button: #431407;
+  --on-button: #FFFFFF;
+  --line: rgba(54, 55, 55, .12);
+  --line-strong: rgba(54, 55, 55, .24);
+
+  --radius: 8px;            /* chips and dots are fully round */
+
+  --font-body: "Geist", "Segoe UI", system-ui, sans-serif;
+  --font-label: "Geist Mono", ui-monospace, Consolas, monospace;
+  --font-name-guide: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font-name-cellar: "Cormorant Garamond", Georgia, serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161718;
+  --surface: #1E2022;
+  --text: #EDE9E3;
+  --text-quiet: #9A968F;
+  --accent: #C9A37C;        /* cork */
+  --button: #EDE9E3;        /* paper */
+  --on-button: #161718;
+  --line: rgba(237, 233, 227, .09);
+  --line-strong: rgba(237, 233, 227, .18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #161718;
+    --surface: #1E2022;
+    --text: #EDE9E3;
+    --text-quiet: #9A968F;
+    --accent: #C9A37C;
+    --button: #EDE9E3;
+    --on-button: #161718;
+    --line: rgba(237, 233, 227, .09);
+    --line-strong: rgba(237, 233, 227, .18);
+  }
+}

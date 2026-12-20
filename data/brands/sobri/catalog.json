@@ -1,0 +1,543 @@
+[
+  {
+    "handle": "cork-pocket-tee-black",
+    "title": "Cork Pocket Tee, Black",
+    "type": "T-shirt",
+    "price_eur": 40,
+    "price_source": "brand",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "test_stock": [
+      5,
+      2,
+      6,
+      4
+    ],
+    "tryon_mode": "on-body",
+    "tags": "apparel, cork-leather, unisex, try-on:on-body",
+    "description_html": "<p>A soft black cotton tee with a chest pocket finished in black cork leather.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfdc6563-ea01-430a-b926-8b08b6c60d0b_4898x3265.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfe792c2-c9b3-41f1-960f-a51a9fd64638_3939x2626.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfdc6563-ea01-430a-b926-8b08b6c60d0b_4898x3265.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfe792c2-c9b3-41f1-960f-a51a9fd64638_3939x2626.png",
+        "show": "man"
+      }
+    ],
+    "material": "organic cotton, with a cork leather strip on the pocket"
+  },
+  {
+    "handle": "sobri-tee-white",
+    "title": "SOBRI Tee, White",
+    "type": "T-shirt",
+    "price_eur": 40,
+    "price_source": "brand",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "test_stock": [
+      4,
+      6,
+      5,
+      3
+    ],
+    "tryon_mode": "on-body",
+    "tags": "apparel, unisex, try-on:on-body",
+    "description_html": "<p>A white cotton tee with one short line of small black print across the chest.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38d20229-463d-460a-a9e1-ef52118862be_3336x4794.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38d20229-463d-460a-a9e1-ef52118862be_3336x4794.png",
+        "show": "man"
+      },
+      {
+        "url": "/photos/tee-white-man.jpg",
+        "show": "man"
+      },
+      {
+        "url": "/photos/tee-white-woman.jpg",
+        "show": "woman"
+      }
+    ],
+    "material": "organic cotton"
+  },
+  {
+    "handle": "2020-message-tee",
+    "title": "2020 message tee",
+    "type": "T-shirt",
+    "price_eur": 40,
+    "price_source": "brand",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "test_stock": [
+      4,
+      6,
+      5,
+      3
+    ],
+    "tryon_mode": "on-body",
+    "tags": "apparel, unisex, try-on:on-body",
+    "description_html": "<p>A white organic cotton tee with SOBRI and a short Portuguese note on the chest. The note says it is genderless, designed in Porto and made in Barcelos.</p>",
+    "images": [
+      "/photos/note-tee-man.jpg",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e9240e2-5a42-47b1-bd71-4819144881c6_1632x2449.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d0fd4c6-e954-4a52-936f-17bf5d299893_1676x2386.png"
+    ],
+    "views": [
+      {
+        "url": "/photos/note-tee-man.jpg",
+        "show": "man"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d0fd4c6-e954-4a52-936f-17bf5d299893_1676x2386.png",
+        "show": "woman"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e9240e2-5a42-47b1-bd71-4819144881c6_1632x2449.png",
+        "show": "woman"
+      }
+    ],
+    "material": "organic cotton"
+  },
+  {
+    "handle": "cork-pocket-knit-black",
+    "title": "Cork Pocket Knit, Black",
+    "type": "Sweater",
+    "price_eur": 70,
+    "price_source": "estimate",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "test_stock": [
+      3,
+      4,
+      3,
+      2
+    ],
+    "tryon_mode": "on-body",
+    "tags": "apparel, knitwear, cork-leather, unisex, try-on:on-body",
+    "description_html": "<p>A black knit with a cork leather pocket strip.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffcb3eb1e-73a7-4639-89a8-aa1716d998ec_1696x2358.jpeg"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffcb3eb1e-73a7-4639-89a8-aa1716d998ec_1696x2358.jpeg",
+        "show": "woman"
+      },
+      {
+        "url": "/photos/knit-woman.jpg",
+        "show": "woman"
+      },
+      {
+        "url": "/photos/knit-woman-pocket.jpg",
+        "show": "woman"
+      },
+      {
+        "url": "/photos/knit-man.jpg",
+        "show": "man"
+      },
+      {
+        "url": "/photos/knit-detail.jpg",
+        "show": "detail"
+      }
+    ],
+    "material": "organic cotton, with a cork leather strip on the pocket"
+  },
+  {
+    "handle": "cork-baseball-cap",
+    "title": "Cork Baseball Cap",
+    "type": "Cap",
+    "price_eur": 40,
+    "price_source": "brand",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      8
+    ],
+    "tryon_mode": "on-body",
+    "tags": "accessories, headwear, cork-leather, unisex, try-on:on-body",
+    "description_html": "<p>A black baseball cap with a cotton crown, a black cork leather visor and the SOBRI mark. Handcrafted in Romariz, Portugal.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ecccd19-bc09-4e26-9d3e-5445d68681f0_1080x720.jpeg",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc706d42-a493-40af-ba6e-0d969668f017_4898x3266.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ecccd19-bc09-4e26-9d3e-5445d68681f0_1080x720.jpeg",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc706d42-a493-40af-ba6e-0d969668f017_4898x3266.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfe792c2-c9b3-41f1-960f-a51a9fd64638_3939x2626.png",
+        "show": "man"
+      }
+    ],
+    "material": "cotton crown, with a cork leather visor, top button and closure"
+  },
+  {
+    "handle": "bcork-flat-cap",
+    "title": "B.CORK Flat Cap",
+    "type": "Cap",
+    "price_eur": 40,
+    "price_source": "brand",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "test_stock": [
+      4,
+      3
+    ],
+    "tryon_mode": "on-body",
+    "tags": "accessories, headwear, b-cork, try-on:on-body",
+    "description_html": "<p>A flat cap in B.CORK, a cotton fabric coated with natural cork powder, developed with the textile maker TINTEX. Handmade in Porto by Mr. Jose Baiao at Chapelaria Centro da Moda, the oldest hat shop in Porto, open since 1897.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f6fcb9f-ff46-4a24-b214-8cde9fbf4741_1920x1440.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F159d644d-2919-4bee-9b0b-358e9d104705_1920x1440.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f6fcb9f-ff46-4a24-b214-8cde9fbf4741_1920x1440.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F159d644d-2919-4bee-9b0b-358e9d104705_1920x1440.png",
+        "show": "studio"
+      }
+    ],
+    "material": "B.CORK cork-coated cotton"
+  },
+  {
+    "handle": "cork-card-holder",
+    "title": "Cork Card Holder",
+    "type": "Card holder",
+    "price_eur": 20,
+    "price_source": "brand",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      12
+    ],
+    "tryon_mode": "in-hand",
+    "tags": "accessories, small leather goods, cork-leather, try-on:in-hand",
+    "description_html": "<p>A slim black cork card holder with the SOBRI mark heat-branded by hand. Handcrafted in Milheiros de Poiares, Portugal.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99431488-9d81-4370-8955-e292898f7803_4898x3266.jpeg"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99431488-9d81-4370-8955-e292898f7803_4898x3266.jpeg",
+        "show": "studio"
+      }
+    ],
+    "material": "cork leather"
+  },
+  {
+    "handle": "cork-zip-wallet",
+    "title": "Cork Zip Wallet",
+    "type": "Wallet",
+    "price_eur": 35,
+    "price_source": "brand",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      9
+    ],
+    "tryon_mode": "in-hand",
+    "tags": "accessories, small leather goods, cork-leather, try-on:in-hand",
+    "description_html": "<p>A black cork zip wallet with a front card pocket. Handcrafted in Milheiros de Poiares, Portugal.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c5624e5-23f1-4924-90f2-df617250ecec_1416x1408.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4d50ef7-f91a-47f2-923f-f4a935321a0a_1350x1648.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F204fafa9-ac72-42c5-ace6-93281745077b_1249x970.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c5624e5-23f1-4924-90f2-df617250ecec_1416x1408.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4d50ef7-f91a-47f2-923f-f4a935321a0a_1350x1648.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F204fafa9-ac72-42c5-ace6-93281745077b_1249x970.png",
+        "show": "studio"
+      }
+    ],
+    "material": "cork leather"
+  },
+  {
+    "handle": "cork-notebook-sleeve",
+    "title": "Cork Notebook Sleeve",
+    "type": "Stationery",
+    "price_eur": 35,
+    "price_source": "estimate",
+    "sizes": [
+      "A5"
+    ],
+    "test_stock": [
+      7
+    ],
+    "tryon_mode": "in-hand",
+    "tags": "desk, stationery, cork-leather, try-on:in-hand",
+    "description_html": "<p>A black cork sleeve that wraps an A5 notebook. Handcrafted in Benedita, Portugal.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b3e1440-252c-4058-9dfe-924cbec91503_2057x2772.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bf27129-e8b1-4645-8063-ac465f0a69b9_2449x1633.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b3e1440-252c-4058-9dfe-924cbec91503_2057x2772.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bf27129-e8b1-4645-8063-ac465f0a69b9_2449x1633.png",
+        "show": "space"
+      }
+    ],
+    "photo_hint": "your desk or work table",
+    "material": "cork leather"
+  },
+  {
+    "handle": "cork-desk-pad",
+    "title": "Cork Desk Pad",
+    "type": "Desk pad",
+    "price_eur": 45,
+    "price_source": "estimate",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      6
+    ],
+    "tryon_mode": "in-space",
+    "tags": "desk, home office, cork-leather, try-on:in-space",
+    "description_html": "<p>A large black cork desk pad for laptop and keyboard. Handcrafted in Benedita, Portugal.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e178692-3ee5-4de5-b441-5b19dc4d430a_4898x3265.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37ffc03c-a3df-4c66-9ee9-c6e06a04d7e5_4898x3265.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e178692-3ee5-4de5-b441-5b19dc4d430a_4898x3265.png",
+        "show": "space"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37ffc03c-a3df-4c66-9ee9-c6e06a04d7e5_4898x3265.png",
+        "show": "space"
+      }
+    ],
+    "photo_hint": "your desk or work table",
+    "material": "cork leather"
+  },
+  {
+    "handle": "cork-mouse-pad",
+    "title": "Cork Mouse Pad",
+    "type": "Mouse pad",
+    "price_eur": 15,
+    "price_source": "estimate",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      15
+    ],
+    "tryon_mode": "in-space",
+    "tags": "desk, home office, cork-leather, try-on:in-space",
+    "description_html": "<p>A black cork mouse pad. Handcrafted in Benedita, Portugal.</p><p>Cork leather from SEDACOR in S. Paio de Oleiros, Portugal: thin natural cork bonded to an organic cotton base with minimal glue. It shows the real grain of the cork, which you can feel when you touch it.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d038bfa-6e70-4805-b929-9883e999d526_2449x1632.jpeg"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d038bfa-6e70-4805-b929-9883e999d526_2449x1632.jpeg",
+        "show": "space"
+      }
+    ],
+    "photo_hint": "your desk, next to your laptop or screen",
+    "material": "cork leather"
+  },
+  {
+    "handle": "cork-bar-stool",
+    "title": "Cork Bar Stool",
+    "type": "Stool",
+    "price_eur": 150,
+    "price_source": "brand",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      3
+    ],
+    "tryon_mode": "in-space",
+    "tags": "furniture, expanded-cork, try-on:in-space",
+    "description_html": "<p>A bar stool with an expanded cork seat in a dark wood frame, on a black steel Z base. Handcrafted in Benedita, Portugal. It is the stool at the kitchen counter of the SOBRI Cork House in Porto.</p><p>Expanded cork agglomerate: virgin cork granules, mostly from pruned branches, bound only by the cork's own natural resin under steam. No additives, and the process runs mostly on its own biomass waste.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44b7e4c5-cc14-4394-8e86-8baa7b0f4db8_3360x5040.jpeg",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7a16741-c6e3-43c0-abf9-209712c15930_1200x801.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a713c3e-cf67-4b27-983c-6e7aa94a7f58_3328x4992.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44b7e4c5-cc14-4394-8e86-8baa7b0f4db8_3360x5040.jpeg",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7a16741-c6e3-43c0-abf9-209712c15930_1200x801.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a713c3e-cf67-4b27-983c-6e7aa94a7f58_3328x4992.png",
+        "show": "studio"
+      }
+    ],
+    "photo_hint": "your kitchen island or bar counter",
+    "material": "expanded cork, wood and steel"
+  },
+  {
+    "handle": "cork-bench",
+    "title": "Cork Bench",
+    "type": "Bench",
+    "price_eur": 220,
+    "price_source": "estimate",
+    "sizes": [
+      "One size"
+    ],
+    "test_stock": [
+      2
+    ],
+    "tryon_mode": "in-space",
+    "tags": "furniture, expanded-cork, try-on:in-space",
+    "description_html": "<p>A bench with a thick expanded cork seat on a black steel frame with a mesh shelf. Handcrafted in Benedita, Portugal.</p><p>Expanded cork agglomerate: virgin cork granules, mostly from pruned branches, bound only by the cork's own natural resin under steam. No additives, and the process runs mostly on its own biomass waste.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0299a946-11d1-4025-afb4-49c64cdfb72a_4801x3201.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc829ae7c-6a10-4b9e-9cb6-2ade735aac36_5425x3617.jpeg",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbac5e886-287e-45f2-b2e8-2eee81e1225c_1200x801.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0299a946-11d1-4025-afb4-49c64cdfb72a_4801x3201.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc829ae7c-6a10-4b9e-9cb6-2ade735aac36_5425x3617.jpeg",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbac5e886-287e-45f2-b2e8-2eee81e1225c_1200x801.png",
+        "show": "space"
+      }
+    ],
+    "photo_hint": "your hallway or entrance",
+    "material": "expanded cork and steel"
+  },
+  {
+    "handle": "cork-bowl",
+    "title": "Cork Bowl",
+    "type": "Bowl",
+    "price_eur": [
+      20,
+      40
+    ],
+    "price_source": "brand",
+    "sizes": [
+      "Small",
+      "Large"
+    ],
+    "test_stock": [
+      14,
+      10
+    ],
+    "tryon_mode": "in-space",
+    "tags": "homeware, expanded-cork, try-on:in-space",
+    "description_html": "<p>A bowl cut from a solid block of expanded cork on a CNC machine in Benedita, Portugal. For fruit, nuts or keys.</p><p>Expanded cork agglomerate: virgin cork granules, mostly from pruned branches, bound only by the cork's own natural resin under steam. No additives, and the process runs mostly on its own biomass waste.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa279fa23-5590-445f-94ea-18123de376a6_2449x1632.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F171e9dd0-78ad-4f77-b688-34e85b71df74_5419x3613.jpeg",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f2a837c-9091-4b33-a60e-13c133924020_4898x3265.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa279fa23-5590-445f-94ea-18123de376a6_2449x1632.png",
+        "show": "studio"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F171e9dd0-78ad-4f77-b688-34e85b71df74_5419x3613.jpeg",
+        "show": "space"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f2a837c-9091-4b33-a60e-13c133924020_4898x3265.png",
+        "show": "space"
+      }
+    ],
+    "photo_hint": "a table, shelf or kitchen counter",
+    "material": "expanded cork"
+  },
+  {
+    "handle": "cork-coasters",
+    "title": "Cork Coasters, Set of 4",
+    "type": "Coasters",
+    "price_eur": 12,
+    "price_source": "estimate",
+    "sizes": [
+      "Set of 4"
+    ],
+    "test_stock": [
+      20
+    ],
+    "tryon_mode": "in-space",
+    "tags": "homeware, wine, expanded-cork, try-on:in-space",
+    "description_html": "<p>Four thick coasters in expanded cork, made on a CNC machine in Benedita, Portugal.</p><p>Expanded cork agglomerate: virgin cork granules, mostly from pruned branches, bound only by the cork's own natural resin under steam. No additives, and the process runs mostly on its own biomass waste.</p>",
+    "images": [
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F379dec68-e6fe-4d93-8a6d-a12f3b0fb80a_2070x3622.png",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64c802ad-da6b-4089-a510-46930920e2be_2449x1633.jpeg",
+      "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F781d3bfa-2974-416e-bf61-20d9d0347a5f_4898x3265.png"
+    ],
+    "views": [
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F379dec68-e6fe-4d93-8a6d-a12f3b0fb80a_2070x3622.png",
+        "show": "space"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64c802ad-da6b-4089-a510-46930920e2be_2449x1633.jpeg",
+        "show": "space"
+      },
+      {
+        "url": "https://substackcdn.com/image/fetch/w_1456,c_limit,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F781d3bfa-2974-416e-bf61-20d9d0347a5f_4898x3265.png",
+        "show": "space"
+      }
+    ],
+    "photo_hint": "a table or kitchen counter",
+    "material": "expanded cork"
+  }
+]

@@ -1,0 +1,85 @@
+# SOBRI Advisor
+
+**A shopping advisor for SOBRI's cork collection. It answers questions, shows a piece on a person or in a room, and says so when something isn't right for you.**
+
+It's a prototype on a demo store with test stock and test prices. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
+
+![The home page, with a SOBRI photo beside an AI preview of the black Cork Pocket Tee](docs/home.png)
+
+## Why we built it
+
+Cork is hard to judge from a photo. People want to know how it feels, whether a tee will fit and if a stool works at their table.
+
+We started from a good sommelier. They ask one useful question, let you taste, and tell you when a wine isn't the one for you. Here, the taste is an image: the piece on a model, in a room or on your own photo. We call it the Tasting.
+
+![A recorded conversation, with what code decided beside each reply](docs/conversation.png)
+
+## What AI does, and what code does
+
+| Moment | What AI does | What code controls |
+|---|---|---|
+| A question | Writes the answer from SOBRI's own facts | Which facts and skills it gets. Stock and prices come from the store |
+| A size | Asks how you like it to fit | Compares your measurement with the size chart |
+| A discount | Offers it in one sentence | Whether it's allowed, and the 10% limit. Asking for one never works |
+| A preview | Makes the image, then a second AI checks it | What can never be made, the daily limit and one retry at most |
+| A problem with an order | Says sorry and sums it up | No discounts while it's open |
+| Paying | Nothing | Sends you to the store's own checkout |
+
+The advisor also has [seven skills](skills), from sizing to handling a damaged order. Each one is a short guide, and code picks at most two for each message.
+
+## Results, and their limits
+
+| Test | Result | What to know |
+|---|---|---|
+| [Full test](evals/reports/latest-full-check.md), 75 questions | All 75 kept to the rules it must never break. Helpful 4.68 of 5, honest 5.00 | We used these questions to improve it, so they don't show how it does with new ones |
+| [Against a plain chatbot](evals/reports/chatbot-comparison.md), 71 questions | Scored higher on 66, tied on 3 and lower on 2 | An earlier test, scored by the AI judge |
+| Image check, 9 previews | Agreed with a person on 7 | It missed 2 of the 4 images the person rejected |
+| [The judge](evals/reports/judge-test-2.md), 48 replies | Agreed with a person on **75%**. The target was 85% | **Not met, so a person stays in charge of quality** |
+
+The scores come from the version we tested. We've cleaned up the code since, and haven't run the paid tests again. The free checks pass.
+
+![The quality page of the backend, with the judge test](docs/backend.png)
+
+## What went wrong
+
+- **The judge isn't ready.** It caught 12 of the 19 replies a person failed. We changed the scoring guide to allow sensible everyday uses and added four facts. Agreement went from 77% to 75%.
+- **Faster replies made up facts.** We kept the slower setting. Replies take about 3.5 seconds, and our target is 3.
+- **A wallet came out too big, and the image check passed it.** We added a rule about scale, and haven't measured it yet.
+- **Some late orders could still get a discount.** A free check found it, so code now looks for an open problem first.
+
+## When the AI fails
+
+If the AI is down, or the daily limit is reached, the advisor answers from saved facts and shows the real product photos. See [`src/backup.js`](src/backup.js).
+
+## Not finished yet
+
+- It hasn't been tested with real shoppers in a live store.
+- When it passes a problem to the team, nobody receives it.
+- It learns from what people keep or return, but those results are sample data.
+- The word lists that spot an order problem miss many ways of saying it.
+- Previews show one product at a time, and never the exact fit.
+- The discount code is an example.
+
+## Run it
+
+You need Node 24. The pages need no key and no packages.
+
+```bash
+npm start
+```
+
+Open http://localhost:4173. To run the free checks:
+
+```bash
+npm test
+```
+
+To run the advisor itself you need your own Shopify store, with the same products, and a Gemini key. This costs money. Copy `wrangler.example.toml` to `wrangler.toml` and `.dev.vars.example` to `.dev.vars`, then run `npm install` and `npm run dev`. `TEST_LOCK` blocks paid calls until you remove it. One script tag adds the advisor to a store. It's at the top of [`site/widget.js`](site/widget.js).
+
+## How I work
+
+I decide what to build and why, and I test it. Claude Code writes most of the code. Each test question and its result is in [`evals`](evals).
+
+## Design
+
+The pages use the SOBRI design system, in light and dark. You're welcome to read the code and learn from it. The SOBRI name, logo and photos belong to SOBRI, so please don't reuse them. See [LICENSE](LICENSE).

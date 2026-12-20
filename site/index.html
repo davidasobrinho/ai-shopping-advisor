@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOBRI Advisor</title>
+<meta name="description" content="A prototype shopping advisor for SOBRI's cork collection, with its tests and backend.">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top" aria-label="Pages"><div class="wrap">
+  <a class="name" href="index.html" aria-current="page">SOBRI Advisor</a>
+  <a href="conversation.html">Conversations</a>
+  <a href="backend.html">Backend</a>
+  <button type="button" id="theme">Dark</button>
+</div></nav>
+
+<main>
+<header class="wrap hero">
+  <div>
+    <h1>A shopping advisor for SOBRI</h1>
+    <p class="lead">It answers questions about SOBRI's cork collection, shows a piece on a person or in a room, and says so when something isn't right for you.</p>
+    <div class="go"><a class="btn" href="conversation.html">Read a conversation</a><a class="btn second" href="backend.html">See the backend</a></div>
+    <p class="label">Prototype on a demo store. Everything here is recorded.</p>
+  </div>
+  <div class="pair">
+    <figure><img src="checks/img-04-scene.jpg" alt="A woman wearing a white SOBRI tee"><figcaption>SOBRI's photo</figcaption></figure>
+    <figure><img src="checks/img-04-result.jpg" alt="The same photo with a black Cork Pocket Tee"><figcaption>AI preview. It shows the look, not the exact fit.</figcaption></figure>
+  </div>
+</header>
+
+<section><div class="wrap two">
+  <h2>Why we built it</h2>
+  <div>
+    <p>Cork is hard to judge from a photo. People want to know how it feels, whether a tee will fit and if a stool works at their table.</p>
+    <p>We started from a good sommelier. They ask one useful question, let you taste, and tell you when a wine isn't the one for you.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Code for rules, AI for judgement</h2>
+  <table class="stack">
+    <thead><tr><th>Moment</th><th>What AI does</th><th>What code controls</th></tr></thead>
+    <tbody>
+      <tr><th>A question</th><td data-l="AI">Writes the answer from SOBRI's own facts</td><td data-l="Code">Which facts and skills it gets. Stock and prices come from the store</td></tr>
+      <tr><th>A size</th><td data-l="AI">Asks how you like it to fit</td><td data-l="Code">Compares your measurement with the size chart</td></tr>
+      <tr><th>A discount</th><td data-l="AI">Offers it in one sentence</td><td data-l="Code">Whether it's allowed, and the 10% limit. Asking for one never works</td></tr>
+      <tr><th>A preview</th><td data-l="AI">Makes the image, then a second AI checks it</td><td data-l="Code">What can never be made, the daily limit and one retry at most</td></tr>
+      <tr><th>A problem with an order</th><td data-l="AI">Says sorry and sums it up</td><td data-l="Code">No discounts while it's open</td></tr>
+      <tr><th>Paying</th><td data-l="AI">Nothing</td><td data-l="Code">Sends you to the store's own checkout</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <h2>The Tasting</h2>
+    <p>A sommelier pours a little before you choose. The advisor does it with an image: the piece on a model, in a room or on your own photo.</p>
+    <p>Only one product is added. A second AI compares the result with the real product and can reject it.</p>
+    <p>The cork strip on this tee is black. In the second image the AI made it brown, so the check rejected it, and so did a person.</p>
+    <p><a href="backend.html#images">See all nine image checks</a></p>
+  </div>
+  <div class="pair">
+    <figure><img src="checks/pocket-approved.jpg" alt="Close-up of a black tee with a black cork strip" loading="lazy"><figcaption>Approved AI preview</figcaption></figure>
+    <figure><img src="checks/pocket-rejected.jpg" alt="Close-up of a black tee with a brown cork strip" loading="lazy"><figcaption>Rejected AI preview</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <h2>Can an AI judge replace a person?</h2>
+  <div>
+    <p>An AI judge scores every test, so we tested the judge. SOBRI's co-founder scored 48 replies without seeing its scores, then we compared the two.</p>
+    <div class="bars">
+      <div class="bar main"><div class="row"><span>Judge and person agree</span><b>75%</b></div><div class="track"><i style="width:75%"></i></div></div>
+      <div class="bar"><div class="row"><span>Our target</span><b>85%</b></div><div class="track"><i style="width:85%"></i></div></div>
+      <div class="bar"><div class="row"><span>A judge that passes everything</span><b>60%</b></div><div class="track"><i style="width:60%"></i></div></div>
+    </div>
+    <p><b>Not yet, so a person stays in charge of quality.</b> The judge caught 12 of the 19 replies the person failed. We changed the scoring guide once, and agreement went from 77% to 75%.</p>
+    <p><a href="backend.html#quality">See where they disagreed</a></p>
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <h2>What works today</h2>
+    <ul class="plain">
+      <li>75 of 75 test replies kept to the rules it must never break.</li>
+      <li>It scored higher than a plain chatbot on 66 of 71 questions. The chatbot did better on 2, and 3 were tied.</li>
+      <li>Seven skills, from sizing to handling a damaged order.</li>
+      <li>If the AI is down or the daily limit is reached, it still answers from saved facts.</li>
+    </ul>
+    <p class="quiet" style="margin-top:16px">The AI judge gave the scores, and we used the same questions to improve the advisor. They don't show how it does with new ones.</p>
+  </div>
+  <div>
+    <h2>What isn't done</h2>
+    <ul class="plain">
+      <li>It hasn't been tested with real shoppers in a live store.</li>
+      <li>Replies take about 3.5 seconds. Our target is 3. A faster setting made up facts.</li>
+      <li>The image check missed 2 of the 4 images a person rejected.</li>
+      <li>When it passes a problem to the team, nobody receives it yet.</li>
+      <li>It learns from returns, but those returns are sample data.</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">A prototype by David Sobrinho, on a demo store with test stock and test prices. The SOBRI name, logo and photos belong to SOBRI.</div></footer>
+<script type="module" src="page.js"></script>
+</body>
+</html>

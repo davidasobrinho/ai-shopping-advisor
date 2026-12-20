@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conversations, SOBRI Advisor</title>
+<meta name="description" content="Recorded conversations with the SOBRI advisor, and what decided each reply.">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top" aria-label="Pages"><div class="wrap">
+  <a class="name" href="index.html">SOBRI Advisor</a>
+  <a href="conversation.html" aria-current="page">Conversations</a>
+  <a href="backend.html">Backend</a>
+  <button type="button" id="theme">Dark</button>
+</div></nav>
+
+<main class="wrap">
+  <header class="page-head"><h1>Conversations</h1><p class="lead">What the advisor said, and what decided it.</p></header>
+  <p class="notice">These are recorded tests. No real shoppers wrote them. Each reply was tested on its own, and we put them in order here.</p>
+  <div class="chips" id="pick" role="group" aria-label="Choose a conversation"></div>
+  <div id="talk" aria-live="polite"></div>
+  <p style="margin:28px 0 64px"><a href="backend.html">See all 75 recorded replies</a></p>
+</main>
+
+<footer><div class="wrap">A prototype by David Sobrinho, on a demo store with test stock and test prices. The SOBRI name, logo and photos belong to SOBRI.</div></footer>
+<script type="module">
+import { load, turn } from './page.js';
+const d = await load(), by = Object.fromEntries(d.replies.map((r) => [r.id, r]));
+const pick = document.getElementById('pick'), talk = document.getElementById('talk');
+const preview = '<figure class="shot"><img src="tastings/cork-pocket-tee-black.jpg" alt="A woman wearing the black Cork Pocket Tee"><figcaption>AI preview. Only this product was added. It shows the look, not the exact fit. Small details may differ.</figcaption></figure>';
+const notes = {
+  'damaged-order': '<h3>Not finished</h3><p>The prototype records this, but nobody receives it yet.</p>',
+  'second-try': '<h3>Example only</h3><p>The discount code is an example. It doesn\'t work in a store.</p>',
+};
+pick.innerHTML = d.conversations.map((c) => `<button type="button" data-id="${c.id}">${c.name}</button>`).join('');
+function show(id) {
+  const c = d.conversations.find((x) => x.id === id) || d.conversations[0];
+  pick.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === c.id));
+  talk.innerHTML = c.steps.map((s) => turn(by[s], notes[s] || '', s === 'on-a-model' ? preview : '')).join('');
+}
+pick.addEventListener('click', (e) => { const { id } = e.target.dataset; if (id) { history.replaceState(null, '', '#' + id); show(id); } });
+addEventListener('hashchange', () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
