@@ -2,7 +2,7 @@
 
 **A shopping advisor for SOBRI's cork collection. It answers questions, shows a piece on a person or in a room, and says so when something isn't right for you.**
 
-It's a prototype on a demo store with test stock and test prices. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
+It's a prototype on a demo store with test stock and test prices, and we're still building it. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
 
 ![The home page, with a SOBRI photo beside an AI preview of the black Cork Pocket Tee](docs/home.png)
 
@@ -26,6 +26,24 @@ We started from a good sommelier. They ask one useful question, let you taste, a
 | Paying | Nothing | Sends you to the store's own checkout |
 
 The advisor also has [seven skills](skills), from sizing to handling a damaged order. Each one is a short guide, and code picks at most two for each message.
+
+## What works today
+
+- Answers from SOBRI's own facts, tested in English and Portuguese.
+- Size help, including a comparison with a tee you already own.
+- The Tasting: AI previews on a model, in a room or on your own photo, each checked by a second AI.
+- A bag that leads to the store's own checkout.
+- A backend that shows each reply, the skill it used and what code decided.
+
+## Being built next
+
+These have started, and **none of them is in the advisor yet**.
+
+| What | Where it is |
+|---|---|
+| **Spotting a problem in any words.** It knows "arrived damaged", but it can miss the same thing said another way | We wrote 98 test messages. Today's word lists found 8 of the 36 problems in them. The set is hard on purpose, and its labels still need a final check |
+| **A judge we can trust** | The new 0 to 5 scale has been tested twice and is still below target. It needs new replies for a fair test |
+| **More natural answers.** Sensible everyday uses are fine, and a hard fact is never guessed | The rule is in the scoring guide. The advisor still follows the stricter one, and doesn't have the four newest facts |
 
 ## Results, and their limits
 
@@ -51,12 +69,11 @@ The scores come from the version we tested. We've cleaned up the code since, and
 
 If the AI is down, or the daily limit is reached, the advisor answers from saved facts and shows the real product photos. See [`src/backup.js`](src/backup.js).
 
-## Not finished yet
+## Not done
 
 - It hasn't been tested with real shoppers in a live store.
 - When it passes a problem to the team, nobody receives it.
-- It learns from what people keep or return, but those results are sample data.
-- The word lists that spot an order problem miss many ways of saying it.
+- It's set up to learn from what people keep or return, but those results are sample data.
 - Previews show one product at a time, and never the exact fit.
 - The discount code is an example.
 

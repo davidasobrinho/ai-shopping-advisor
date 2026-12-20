@@ -36,6 +36,7 @@ figure{margin:0}
 figcaption{font-size:14px;line-height:1.45;margin-top:8px;color:var(--text-quiet)}
 .pair img{aspect-ratio:3/4;object-fit:cover}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px}
+.three h3+.quiet{margin-bottom:12px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
 table{border-collapse:collapse;width:100%}
 th,td{text-align:left;vertical-align:top;padding:14px 20px 14px 0;border-bottom:1px solid var(--line)}
@@ -102,6 +103,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:14px;color
   .two{gap:8px}
   .hero{padding-top:36px;padding-bottom:48px}
   .three{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #status .three{grid-template-columns:minmax(0,1fr)}
   .stats{grid-template-columns:1fr 1fr}
   .turn{grid-template-columns:minmax(0,1fr)}
   .why{padding-left:14px;border-left:1px solid var(--line-strong)}

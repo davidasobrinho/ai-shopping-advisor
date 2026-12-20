@@ -27,7 +27,7 @@
     <h1>A shopping advisor for SOBRI</h1>
     <p class="lead">It answers questions about SOBRI's cork collection, shows a piece on a person or in a room, and says so when something isn't right for you.</p>
     <div class="go"><a class="btn" href="conversation.html">Read a conversation</a><a class="btn second" href="backend.html">See the backend</a></div>
-    <p class="label">Prototype on a demo store. Everything here is recorded.</p>
+    <p class="label">A prototype on a demo store, still being built.</p>
   </div>
   <div class="pair">
     <figure><img src="checks/img-04-scene.jpg" alt="A woman wearing a white SOBRI tee"><figcaption>SOBRI's photo</figcaption></figure>
@@ -86,27 +86,42 @@
   </div>
 </div></section>
 
-<section><div class="wrap two">
-  <div>
-    <h2>What works today</h2>
-    <ul class="plain">
-      <li>75 of 75 test replies kept to the rules it must never break.</li>
-      <li>It scored higher than a plain chatbot on 66 of 71 questions. The chatbot did better on 2, and 3 were tied.</li>
-      <li>Seven skills, from sizing to handling a damaged order.</li>
-      <li>If the AI is down or the daily limit is reached, it still answers from saved facts.</li>
-    </ul>
-    <p class="quiet" style="margin-top:16px">The AI judge gave the scores, and we used the same questions to improve the advisor. They don't show how it does with new ones.</p>
+<section id="status"><div class="wrap">
+  <h2>Where it stands</h2>
+  <div class="three">
+    <div>
+      <h3>Works today</h3>
+      <p class="quiet">In the prototype</p>
+      <ul class="plain">
+        <li>Answers, size help, AI previews and a bag that leads to the store's checkout.</li>
+        <li>Seven skills, from sizing to handling a damaged order.</li>
+        <li>75 of 75 test replies kept to the rules it must never break.</li>
+        <li>It scored higher than a plain chatbot on 66 of 71 questions. The chatbot did better on 2, and 3 were tied.</li>
+        <li>If the AI is down or the daily limit is reached, it still answers from saved facts.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Being built next</h3>
+      <p class="quiet">Started, and not in the advisor yet</p>
+      <ul class="plain">
+        <li><b>Spotting a problem in any words.</b> It knows "arrived damaged", but it can miss the same thing said another way. Its word lists found 8 of 36 problems in a test we made hard on purpose.</li>
+        <li><b>A judge we can trust.</b> The new 0 to 5 scale has been tested twice and is still below target. It needs new replies for a fair test.</li>
+        <li><b>More natural answers.</b> It should suggest sensible everyday uses and still never guess a hard fact, like a measurement.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Not done</h3>
+      <p class="quiet">Known gaps</p>
+      <ul class="plain">
+        <li>It hasn't been tested with real shoppers in a live store.</li>
+        <li>Replies take about 3.5 seconds. Our target is 3. A faster setting made up facts.</li>
+        <li>The image check missed 2 of the 4 images a person rejected.</li>
+        <li>When it passes a problem to the team, nobody receives it yet.</li>
+        <li>It's set up to learn from returns, but those returns are sample data.</li>
+      </ul>
+    </div>
   </div>
-  <div>
-    <h2>What isn't done</h2>
-    <ul class="plain">
-      <li>It hasn't been tested with real shoppers in a live store.</li>
-      <li>Replies take about 3.5 seconds. Our target is 3. A faster setting made up facts.</li>
-      <li>The image check missed 2 of the 4 images a person rejected.</li>
-      <li>When it passes a problem to the team, nobody receives it yet.</li>
-      <li>It learns from returns, but those returns are sample data.</li>
-    </ul>
-  </div>
+  <p class="quiet" style="margin-top:28px">An AI judge gave the scores, and we used the same questions to improve the advisor. They don't show how it does with new ones.</p>
 </div></section>
 </main>
 
