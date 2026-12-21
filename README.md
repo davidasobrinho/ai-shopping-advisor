@@ -1,6 +1,6 @@
-# SOBRI Advisor
+# AI shopping advisor
 
-**A shopping advisor for SOBRI's cork collection. It answers questions, shows a piece on a person or in a room, and says so when something isn't right for you.**
+**A shopping advisor, tested on SOBRI's cork collection. It answers questions, shows a piece on a person or in a room, and says so when something isn't right for you.**
 
 It's a prototype on a demo store with test stock and test prices, and we're still building it. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
 
