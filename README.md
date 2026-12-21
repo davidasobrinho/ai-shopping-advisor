@@ -2,7 +2,20 @@
 
 **A shopping advisor, tested on SOBRI's cork collection. It answers questions, shows a piece on a person or in a room, and says so when something isn't right for you.**
 
-It's a prototype on a demo store with test stock and test prices, and we're still building it. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
+It's a prototype on a demo store with test stock and test prices, and it isn't finished. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
+
+![A 35 second replay of recorded replies: a preview of the tee on a model, size help, then an honest no about a stool at a dining table](docs/demo.gif)
+
+The replay uses saved replies from the tests, word for word. There's no live demo: every preview costs money, and a public version would need a security review first.
+
+## What's missing
+
+- **The AI judge isn't good enough to trust alone.** It agrees with a person on 75% of replies, and the target is 85%. A person still has to check quality.
+- **Previews show the look, not the fit.** Nobody can yet see from an image whether a size will fit them.
+- **The size rule for images isn't measured.** A wallet came out too big and the check passed it. We added a rule about scale and haven't tested it.
+- **No real shoppers have used it.** Every result comes from test questions we wrote.
+
+**What I'd do next:** put it in front of a few real shoppers, fix how it spots an order problem said in everyday words, and test the judge again on new replies.
 
 ![The home page, with a SOBRI photo beside an AI preview of the black Cork Pocket Tee](docs/home.png)
 
@@ -35,7 +48,7 @@ The advisor also has [seven skills](skills), from sizing to handling a damaged o
 - A bag that leads to the store's own checkout.
 - A backend that shows each reply, the skill it used and what code decided.
 
-## Being built next
+## Started, not finished
 
 These have started, and **none of them is in the advisor yet**.
 

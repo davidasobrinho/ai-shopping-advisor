@@ -17,7 +17,7 @@ IMAGE_MODEL = "gemini-3.1-flash-image"
 JUDGE_MODEL = "gemini-3.5-flash"
 CHAT_THINKING = "low"
 # Both limits reset at midnight UTC. Spending is an estimate (src/usage.js).
-DAILY_IMAGE_CAP = "20"
+DAILY_IMAGE_CAP = "10"
 DAILY_SPEND_CAP = "2.50"
 
 # Optional. Without a database, the notebook and outcomes last until the Worker restarts.
