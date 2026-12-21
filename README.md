@@ -1,31 +1,15 @@
 # AI shopping advisor
 
-**A shopping advisor, tested on SOBRI's cork collection. It answers questions, shows a piece on a person or in a room, and says so when something isn't right for you.**
-
-It's a prototype on a demo store with test stock and test prices, and it isn't finished. The pages here show recorded tests and sample data. There are no real shoppers, orders or sales in them.
+**See it on you. Trust the advice. Keep what you buy.**
+An AI sales associate for products that are hard to judge online.
 
 ![A 35 second replay of recorded replies: a preview of the tee on a model, size help, then an honest no about a stool at a dining table](docs/demo.gif)
 
-The replay uses saved replies from the tests, word for word. There's no live demo: every preview costs money, and a public version would need a security review first.
+A prototype on a demo store, replaying saved test replies word for word. There's no live demo, because every preview costs money.
 
-## What's missing
+## The bet
 
-- **The AI judge isn't good enough to trust alone.** It agrees with a person on 75% of replies, and the target is 85%. A person still has to check quality.
-- **Previews show the look, not the fit.** Nobody can yet see from an image whether a size will fit them.
-- **The size rule for images isn't measured.** A wallet came out too big and the check passed it. We added a rule about scale and haven't tested it.
-- **No real shoppers have used it.** Every result comes from test questions we wrote.
-
-**What I'd do next:** put it in front of a few real shoppers, fix how it spots an order problem said in everyday words, and test the judge again on new replies.
-
-![The home page, with a SOBRI photo beside an AI preview of the black Cork Pocket Tee](docs/home.png)
-
-## Why we built it
-
-Cork is hard to judge from a photo. People want to know how it feels, whether a tee will fit and if a stool works at their table.
-
-We started from a good sommelier. They ask one useful question, let you taste, and tell you when a wine isn't the one for you. Here, the taste is an image: the piece on a model, in a room or on your own photo. We call it the Tasting.
-
-![A recorded conversation, with what code decided beside each reply](docs/conversation.png)
+Online, the products that are hard to judge, like texture, fit or scale, are the ones shoppers hesitate on or send back. The best sales associates in a store solve that: they know the product, let you see it on you, and give advice you trust. This advisor brings that online. The bet is that confident shoppers buy more and return less. Real shoppers have to prove it next.
 
 ## What AI does, and what code does
 
@@ -39,6 +23,36 @@ We started from a good sommelier. They ask one useful question, let you taste, a
 | Paying | Nothing | Sends you to the store's own checkout |
 
 The advisor also has [seven skills](skills), from sizing to handling a damaged order. Each one is a short guide, and code picks at most two for each message.
+
+## Built for any brand
+
+SOBRI's cork collection is the first test. The engine stays the same, and each brand brings three things:
+
+- **its facts:** products, materials, care and sizes;
+- **its skills:** short guides for sizing, gifting, problems and more;
+- **its rules,** kept in code: discount limits, what can never be shown, and the daily preview budget.
+
+Checkout stays in the brand's own store.
+
+## What's missing
+
+- **The AI judge isn't good enough to trust alone.** It agrees with a person on 75% of replies, and the target is 85%. A person still has to check quality.
+- **Previews show the look, not the fit.** Nobody can yet see from an image whether a size will fit them.
+- **The size rule for images isn't measured.** A wallet came out too big and the check passed it. We added a rule about scale and haven't tested it.
+- **No real shoppers have used it.** Every result comes from test questions we wrote.
+- **It hasn't run for a second brand yet.** Everything so far uses SOBRI's facts.
+
+**What I'd do next:** put it in front of a few real shoppers, fix how it spots an order problem said in everyday words, and test the judge again on new replies.
+
+## Why we built it
+
+Cork is a good first test: people want to know how it feels, whether a tee will fit and if a stool works at their table.
+
+We started from a good sommelier. They ask one useful question, let you taste, and tell you when a wine isn't the one for you. Here, the taste is an image: the piece on a model, in a room or on your own photo. We call it the Tasting. The test stock and prices are for the demo, and the pages show recorded tests and sample data, with no real shoppers or orders.
+
+![The home page, with a SOBRI photo beside an AI preview of the black Cork Pocket Tee](docs/home.png)
+
+![A recorded conversation, with what code decided beside each reply](docs/conversation.png)
 
 ## What works today
 
