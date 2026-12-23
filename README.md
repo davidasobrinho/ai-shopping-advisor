@@ -78,7 +78,7 @@ These have started, and **none of them is in the advisor yet**.
 |---|---|---|
 | [Full test](evals/reports/latest-full-check.md), 75 questions | All 75 kept to the rules it must never break. Helpful 4.68 of 5, honest 5.00 | We used these questions to improve it, so they don't show how it does with new ones |
 | [Against a plain chatbot](evals/reports/chatbot-comparison.md), 71 questions | Scored higher on 66, tied on 3 and lower on 2 | An earlier test, scored by the AI judge |
-| Spotting an order problem, 98 test messages | No discount in 35 of the 36 messages where one would be wrong. Word lists alone got 11 | "Nobody answers your emails" still got one. We have since fixed it, tested only for free so far |
+| Spotting an order problem, 98 test messages | No discount in 35 of the 36 messages where one would be wrong. Word lists alone got 11 | "Nobody answers your emails" still got one. We have since fixed it. A free test then got all 36, and one live question confirmed the fix. The full paid test hasn't been run again |
 | Image check, 9 previews | Agreed with a person on 7 | It missed 2 of the 4 images the person rejected |
 | [The judge](evals/reports/judge-test-2.md), 48 replies | Agreed with a person on **75%**. The target was 85% | **Not met, so a person stays in charge of quality** |
 
