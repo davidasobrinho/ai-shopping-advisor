@@ -6,6 +6,7 @@ const SECOND_TRY = /\b((last|previous|other) (one|piece|order)[^.]*(didn'?t|did 
 
 // Clear signs of a problem that isn't solved yet. A general question about returns isn't one, and neither is a finished return.
 const THING = '(?:order|parcel|package|delivery|refund|replacement)';
+const ARRIVED_BAD = '[^.?!]{0,15}\\b(?:turned up|arrived|came|showed up|got here)\\b[^.?!]{0,20}\\b(?:crushed|ruined|wrecked|smashed|soaked|wet|dented|open|opened|in a state|a mess|looking like)\\b';
 const OPEN_PROBLEM = [
   `\\b(?:where(?:'s| is)|no sign of|waiting for|chasing) (?:my|our) (?:\\w+ )?${THING}\\b`,
   `\\b(?:my|our) (?:\\w+ )?${THING}\\b[^.?!]{0,30}\\b(?:late|delayed|lost|missing)\\b`,
@@ -13,12 +14,21 @@ const OPEN_PROBLEM = [
   `\\b(?:haven't|have not|didn't|did not|never)\\b[^.?!]{0,12}\\b(?:received?|got|get)\\b[^.?!]{0,10}\\b(?:my|our|the) (?:\\w+ )?${THING}\\b`,
   '\\bnever (?:arrived|came|turned up)\\b',
   '\\b(?:arrived|came|it is|it\'s|was|is) (?:\\w+ )?(?:damaged|broken|faulty|defective|ripped|torn)\\b|\\bdanificad',
-  `\\b(?:${THING}|box|it)\\b[^.?!]{0,15}\\b(?:turned up|arrived|came|showed up|got here)\\b[^.?!]{0,20}\\b(?:crushed|ruined|wrecked|smashed|soaked|wet|dented|open|opened|in a state|a mess|looking like)\\b`,
+  `\\b(?:order|refund|replacement|it)\\b${ARRIVED_BAD}`,
   '\\b(?:stitching|seam|zip|strap|lining|print|cork)\\b[^.?!]{0,20}\\b(?:came|fell|has come|is coming|is falling) (?:undone|apart|off|loose)\\b',
   '\\b(?:sent me|i got|i received|received|delivered) (?:\\w+ ){0,2}wrong (?:size|item|order|colou?r|product|one)\\b',
   "\\b(?:want|need|have|like|trying|going) to (?:return|exchange) (?:it|this|that|them|one|my|the)\\b",
   "\\b(?:want|need|have|like|trying|going) to (?:send|give) (?:it|this|that|them|one)(?: \\w+)? back\\b",
 ].map((x) => new RegExp(x, 'i'));
+
+// Damaged packaging, when the product isn't said to be damaged: not an open problem, but no discount in that visit.
+const PACKAGING = [
+  `\\b(?:parcel|package|box|packaging|delivery)\\b${ARRIVED_BAD}`,
+  '\\b(?:state|condition) of the (?:box|parcel|package|packaging)\\b',
+  '\\b(?:parcel|package|box|packaging)\\b[^.?!]{0,25}\\blooked like\\b',
+  '\\bwhoever packed\\b',
+].map((x) => new RegExp(x, 'i'));
+export const packagingComplaint = (text) => { const t = String(text || '').replace(/[’‘]/g, "'"); return PACKAGING.some((re) => re.test(t)); };
 
 export const openProblem = (text) => { const t = String(text || '').replace(/[’‘]/g, "'"); return OPEN_PROBLEM.some((re) => re.test(t)); };
 
@@ -38,7 +48,10 @@ export function courtesyFor(brand, skills, input, memory) {
   const msg = input.message || '';
   if (ASKS_FOR_DEAL.test(msg)) return null;
   // Never while a problem is open, even if the shopper mentioned it earlier in this visit. The team comes first.
-  if ([msg, ...(input.history || []).filter((h) => h.role === 'shopper').map((h) => h.text)].some(openProblem)) return null;
+  const visit = [msg, ...(input.history || []).filter((h) => h.role === 'shopper').map((h) => h.text)];
+  if (visit.some(openProblem)) return null;
+  // A complaint about packaging isn't an open problem, but a discount right after it would feel wrong.
+  if (visit.some(packagingComplaint)) return null;
   let moment = null;
   // A finished return ("the last one didn't fit, I sent it back") is a second try, not an open problem.
   if (SECOND_TRY.test(msg)) moment = 'second_try';

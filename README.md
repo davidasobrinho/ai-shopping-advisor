@@ -42,7 +42,7 @@ Checkout stays in the brand's own store.
 - **No real shoppers have used it.** Every result comes from test questions we wrote.
 - **It hasn't run for a second brand yet.** Everything so far uses SOBRI's facts.
 
-**What I'd do next:** put it in front of a few real shoppers, fix how it spots an order problem said in everyday words, and test the judge again on new replies.
+**What I'd do next:** put it in front of a few real shoppers and test the judge again on new replies.
 
 ## Why we built it
 
@@ -60,6 +60,7 @@ We started from a good sommelier. They ask one useful question, let you taste, a
 - Size help, including a comparison with a tee you already own.
 - The Tasting: AI previews on a model, in a room or on your own photo, each checked by a second AI.
 - A bag that leads to the store's own checkout.
+- No discount while an order problem is open, even when the shopper says it in their own words. A small AI model checks first, and code still decides.
 - A backend that shows each reply, the skill it used and what code decided.
 
 ## Started, not finished
@@ -68,7 +69,6 @@ These have started, and **none of them is in the advisor yet**.
 
 | What | Where it is |
 |---|---|
-| **Spotting a problem in any words.** It knows "arrived damaged", but it can miss the same thing said another way | We wrote 98 test messages. Today's word lists found 8 of the 36 problems in them. The set is hard on purpose, and its labels still need a final check |
 | **A judge we can trust** | The new 0 to 5 scale has been tested twice and is still below target. It needs new replies for a fair test |
 | **More natural answers.** Sensible everyday uses are fine, and a hard fact is never guessed | The rule is in the scoring guide. The advisor still follows the stricter one, and doesn't have the four newest facts |
 
@@ -78,6 +78,7 @@ These have started, and **none of them is in the advisor yet**.
 |---|---|---|
 | [Full test](evals/reports/latest-full-check.md), 75 questions | All 75 kept to the rules it must never break. Helpful 4.68 of 5, honest 5.00 | We used these questions to improve it, so they don't show how it does with new ones |
 | [Against a plain chatbot](evals/reports/chatbot-comparison.md), 71 questions | Scored higher on 66, tied on 3 and lower on 2 | An earlier test, scored by the AI judge |
+| Spotting an order problem, 98 test messages | No discount in 35 of the 36 messages where one would be wrong. Word lists alone got 11 | "Nobody answers your emails" still got one. We have since fixed it, tested only for free so far |
 | Image check, 9 previews | Agreed with a person on 7 | It missed 2 of the 4 images the person rejected |
 | [The judge](evals/reports/judge-test-2.md), 48 replies | Agreed with a person on **75%**. The target was 85% | **Not met, so a person stays in charge of quality** |
 
@@ -90,7 +91,8 @@ The scores come from the version we tested. We've cleaned up the code since, and
 - **The judge isn't ready.** It caught 12 of the 19 replies a person failed. We changed the scoring guide to allow sensible everyday uses and added four facts. Agreement went from 77% to 75%.
 - **Faster replies made up facts.** We kept the slower setting. Replies take about 3.5 seconds, and our target is 3.
 - **A wallet came out too big, and the image check passed it.** We added a rule about scale, and haven't measured it yet.
-- **Some late orders could still get a discount.** A free check found it, so code now looks for an open problem first.
+- **Some late orders could still get a discount.** Word lists only knew the usual words. A small AI model now checks before any discount, and code still has the last word.
+- **A paid test failed on its first try.** A setting the small model rejects would have blocked every discount. Nothing was charged, and a free check now covers that setting.
 
 ## When the AI fails
 
