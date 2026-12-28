@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node scripts/serve.mjs",
     "build": "node scripts/build-data.mjs",
-    "test": "node evals/skills-check.mjs && node evals/problem-check-check.mjs && node evals/photo-requests-check.mjs && node evals/categories-check.mjs && node evals/access-check.mjs && node evals/judge/judge-check.test.mjs && node evals/site-check.mjs",
+    "test": "node evals/skills-check.mjs && node evals/problem-check-check.mjs && node evals/skill-choice-check.mjs && node evals/photo-requests-check.mjs && node evals/categories-check.mjs && node evals/access-check.mjs && node evals/judge/judge-check.test.mjs && node evals/site-check.mjs",
     "dev": "wrangler dev --port 8787"
   },
   "devDependencies": {

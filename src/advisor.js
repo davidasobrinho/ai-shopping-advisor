@@ -5,6 +5,7 @@ import { catalogFor, createCart } from './shopify.js';
 import { chartFor, readOwnTop, compareOwnTop, compareText, isBetweenSizes, wantsExactFit, fitNote, fitChoices, isFitChoice, namedStock } from './fit.js';
 import { courtesyFor, offersDiscount, openProblem, packagingComplaint, removeDiscounts } from './courtesy.js';
 import { problemCheck } from './problem-check.js';
+import { chooseSkills } from './skill-choice.js';
 import { generateJson } from './gemini.js';
 import { pickSkills, skillBlock } from './skills.js';
 import { insightsFor, insightText } from './outcomes.js';
@@ -269,13 +270,19 @@ export async function advise(env, input) {
     };
   }
 
-  // 4. Conversation: pick skills in code, let the model decide, then check every action in code.
-  // A short reply ("M", "Not sure") continues the topic before it, so route on the last shopper message too.
+  // 4. Conversation: a small model picks the skills (code keeps the open-problem rule), the model answers, then code checks every action.
+  // A short reply ("M", "Not sure") continues the topic before it, so the word lists route on the last shopper message too.
   const lastShopper = [...(input.history || [])].reverse().find((h) => h.role === 'shopper')?.text || '';
   const short = (input.message || '').trim().split(/\s+/).length < 4;
-  const skills = pickSkills({ message: short ? `${lastShopper} ${input.message || ''}` : input.message, event: input.event });
-  let courtesy = courtesyFor(brand, skills, input, memory);
   const visitSaid = [input.message || '', ...(input.history || []).filter((h) => h.role === 'shopper').map((h) => h.text)];
+  let skills;
+  if (env.SKILL_CHOICE === 'words') skills = pickSkills({ message: short ? `${lastShopper} ${input.message || ''}` : input.message, event: input.event }); // the old way, kept as a switch to roll back
+  else {
+    const choice = await chooseSkills(env, { message: input.message, history: input.history, event: input.event, problem: visitSaid.some(openProblem) });
+    decision.skill_choice = choice;
+    skills = choice.skills;
+  }
+  let courtesy = courtesyFor(brand, skills, input, memory);
   let packaging = !visitSaid.some(openProblem) && visitSaid.some(packagingComplaint);
   // Before any discount, a small model checks for a problem the word lists missed. Unsure or failed counts as open.
   if (courtesy) {
